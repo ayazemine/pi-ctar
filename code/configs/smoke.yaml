@@ -1,0 +1,45 @@
+# Tiny end-to-end smoke test on synthetic data + placeholder hardware profiles.
+# NEVER report results produced with this file.
+#   python data/prepare_data.py synthetic --out-dir data/synthetic --days 8
+#   python orchestrator.py --mode full --proposed PICTAR --gpus cpu --config configs/smoke.yaml --allow-placeholder
+extends: experiments.yaml
+
+paths:                          # synthetic data + placeholder hardware live apart from the real files
+  calibration: configs/calibration_placeholder.json
+  accuracy_profiles: configs/accuracy_profiles_placeholder.json
+  carbon:
+    FR: data/synthetic/carbon_fr.csv
+    TR: data/synthetic/carbon_tr.csv
+  workload_trace: data/synthetic/workload_trace.csv
+  runs: runs_smoke
+  artifacts: runs_smoke/artifacts
+
+sim:
+  allow_synthetic_data: true
+  timeseries_seeds: [42]
+  start_hour: 11                # window 11:00-13:00 UTC covers the synthetic load peak (thermal pressure)
+
+workload_scaling: {target_peak_edge_util: 1.2, peak_quantile: 0.99}
+
+splits: {tune_days: [0], holdout_days: [1]}
+
+controller:
+  outer_de: {popsize: 2, maxiter: 1, horizon_s: 300}
+
+mlp_model: {epochs: 400}
+
+ppo: {timesteps_per_config: 4096}
+tuning: {budget: 2, hours: 2}
+oracle: {time_limit_s: 120}
+
+full:
+  hours: 2
+  seeds: [100, 101]
+  regimes: [ID]
+  scenarios: [edgeFR_cloudTR]
+  workloads: [resnet]
+  noise_test: {methods: [PICTAR, CarbonOnly], regimes: [ID], workloads: [resnet]}
+
+edge:
+  thermal_envelope: {t_crit_c: null}   # placeholder devices keep their own T_crit
+  replicas_per_device: 1               # two placeholder types already give two nodes

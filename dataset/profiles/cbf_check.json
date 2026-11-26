@@ -1,0 +1,66 @@
+{
+  "ID": {
+    "dt": 10.0,
+    "t_amb_max": 26.0,
+    "devices": {
+      "nvidia_geforce_rtx_3090": {
+        "alpha_R": 0.07195388807497204,
+        "V1_alpha_R_lt_1": true,
+        "delta_c": 5.252553712681717,
+        "T_crit": 80.0,
+        "T_throttle": 95.0,
+        "g_eff": 12.897789636580224,
+        "rho": 0.6425804703564414,
+        "b": 0.02771168856947851,
+        "rho_d": 0.6854826110659268,
+        "b_d": 0.0963272682607399,
+        "R_jc": 0.06676539778074406,
+        "T_amb_eff_max": 36.109229661014474,
+        "T_eq_idle_at_tamb_max": 40.247759664832174,
+        "delta_max_V2a": 12.35430662859074,
+        "V2a_idle_cooling_exceeds_delta": true,
+        "gamma_lo": 0.14533099428875726,
+        "gamma_hi_plan_euler": 0.4422632243643894,
+        "V3_Tcrit_below_throttle": true,
+        "feasible": true
+      }
+    },
+    "gamma_interval": [
+      0.15259754400319514,
+      0.999
+    ],
+    "all_feasible": true
+  },
+  "OOD": {
+    "dt": 10.0,
+    "t_amb_max": 36.0,
+    "devices": {
+      "nvidia_geforce_rtx_3090": {
+        "alpha_R": 0.07195388807497204,
+        "V1_alpha_R_lt_1": true,
+        "delta_c": 5.252553712681717,
+        "T_crit": 80.0,
+        "T_throttle": 95.0,
+        "g_eff": 12.897789636580224,
+        "rho": 0.6425804703564414,
+        "b": 0.02771168856947851,
+        "rho_d": 0.6854826110659268,
+        "b_d": 0.0963272682607399,
+        "R_jc": 0.06676539778074406,
+        "T_amb_eff_max": 46.109229661014474,
+        "T_eq_idle_at_tamb_max": 50.247759664832174,
+        "delta_max_V2a": 9.209132739250007,
+        "V2a_idle_cooling_exceeds_delta": true,
+        "gamma_lo": 0.190781145101015,
+        "gamma_hi_plan_euler": 0.4422632243643894,
+        "V3_Tcrit_below_throttle": true,
+        "feasible": true
+      }
+    },
+    "gamma_interval": [
+      0.20032020235606574,
+      0.999
+    ],
+    "all_feasible": true
+  }
+}

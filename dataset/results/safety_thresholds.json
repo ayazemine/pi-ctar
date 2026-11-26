@@ -1,0 +1,194 @@
+{
+  "edgeFR_cloudTR|bert|ID|0.0": {
+    "best_safe": "LatencyGreedy",
+    "reduction": 0.8039641286407706
+  },
+  "edgeFR_cloudTR|bert|ID|0.001": {
+    "best_safe": "Clover",
+    "reduction": 0.19168062258367957
+  },
+  "edgeFR_cloudTR|bert|ID|0.01": {
+    "best_safe": "Clover",
+    "reduction": 0.19168062258367957
+  },
+  "edgeFR_cloudTR|bert|ID|0.05": {
+    "best_safe": "Clover",
+    "reduction": 0.19168062258367957
+  },
+  "edgeFR_cloudTR|bert|OOD|0.0": {
+    "best_safe": "PlainMLP",
+    "reduction": 0.657156167349275
+  },
+  "edgeFR_cloudTR|bert|OOD|0.001": {
+    "best_safe": "PlainMLP",
+    "reduction": 0.657156167349275
+  },
+  "edgeFR_cloudTR|bert|OOD|0.01": {
+    "best_safe": "PlainMLP",
+    "reduction": 0.657156167349275
+  },
+  "edgeFR_cloudTR|bert|OOD|0.05": {
+    "best_safe": "MPC",
+    "reduction": 0.5642655615719294
+  },
+  "edgeFR_cloudTR|resnet|ID|0.0": {
+    "best_safe": "Clover",
+    "reduction": 0.37871278732652125
+  },
+  "edgeFR_cloudTR|resnet|ID|0.001": {
+    "best_safe": "LatencyGreedy",
+    "reduction": 0.10654292117653996
+  },
+  "edgeFR_cloudTR|resnet|ID|0.01": {
+    "best_safe": "LatencyGreedy",
+    "reduction": 0.10654292117653996
+  },
+  "edgeFR_cloudTR|resnet|ID|0.05": {
+    "best_safe": "FlopStatic",
+    "reduction": -0.27465931513092445
+  },
+  "edgeFR_cloudTR|resnet|OOD|0.0": {
+    "best_safe": "PlainMLP",
+    "reduction": 0.42181636441502857
+  },
+  "edgeFR_cloudTR|resnet|OOD|0.001": {
+    "best_safe": "PlainMLP",
+    "reduction": 0.42181636441502857
+  },
+  "edgeFR_cloudTR|resnet|OOD|0.01": {
+    "best_safe": "PlainMLP",
+    "reduction": 0.42181636441502857
+  },
+  "edgeFR_cloudTR|resnet|OOD|0.05": {
+    "best_safe": "MPC",
+    "reduction": 0.003769695660890471
+  },
+  "edgeTR_cloudDE|bert|ID|0.0": {
+    "best_safe": "PlainMLP",
+    "reduction": -0.11156261167106551
+  },
+  "edgeTR_cloudDE|bert|ID|0.001": {
+    "best_safe": "PlainMLP",
+    "reduction": -0.11156261167106551
+  },
+  "edgeTR_cloudDE|bert|ID|0.01": {
+    "best_safe": "PlainMLP",
+    "reduction": -0.11156261167106551
+  },
+  "edgeTR_cloudDE|bert|ID|0.05": {
+    "best_safe": "PlainMLP",
+    "reduction": -0.11156261167106551
+  },
+  "edgeTR_cloudDE|bert|OOD|0.0": {
+    "best_safe": "Clover",
+    "reduction": -0.07939125009921111
+  },
+  "edgeTR_cloudDE|bert|OOD|0.001": {
+    "best_safe": "Clover",
+    "reduction": -0.07939125009921111
+  },
+  "edgeTR_cloudDE|bert|OOD|0.01": {
+    "best_safe": "Clover",
+    "reduction": -0.07939125009921111
+  },
+  "edgeTR_cloudDE|bert|OOD|0.05": {
+    "best_safe": "Clover",
+    "reduction": -0.07939125009921111
+  },
+  "edgeTR_cloudDE|resnet|ID|0.0": {
+    "best_safe": "PlainMLP",
+    "reduction": -0.005257787486679932
+  },
+  "edgeTR_cloudDE|resnet|ID|0.001": {
+    "best_safe": "PlainMLP",
+    "reduction": -0.005257787486679932
+  },
+  "edgeTR_cloudDE|resnet|ID|0.01": {
+    "best_safe": "PlainMLP",
+    "reduction": -0.005257787486679932
+  },
+  "edgeTR_cloudDE|resnet|ID|0.05": {
+    "best_safe": "PlainMLP",
+    "reduction": -0.005257787486679932
+  },
+  "edgeTR_cloudDE|resnet|OOD|0.0": {
+    "best_safe": "PlainMLP",
+    "reduction": -0.0037793817567195465
+  },
+  "edgeTR_cloudDE|resnet|OOD|0.001": {
+    "best_safe": "PlainMLP",
+    "reduction": -0.0037793817567195465
+  },
+  "edgeTR_cloudDE|resnet|OOD|0.01": {
+    "best_safe": "PlainMLP",
+    "reduction": -0.0037793817567195465
+  },
+  "edgeTR_cloudDE|resnet|OOD|0.05": {
+    "best_safe": "PlainMLP",
+    "reduction": -0.0037793817567195465
+  },
+  "edgeTR_cloudFR|bert|ID|0.0": {
+    "best_safe": "PlainMLP",
+    "reduction": 9.64399898162327e-06
+  },
+  "edgeTR_cloudFR|bert|ID|0.001": {
+    "best_safe": "PlainMLP",
+    "reduction": 9.64399898162327e-06
+  },
+  "edgeTR_cloudFR|bert|ID|0.01": {
+    "best_safe": "PlainMLP",
+    "reduction": 9.64399898162327e-06
+  },
+  "edgeTR_cloudFR|bert|ID|0.05": {
+    "best_safe": "PlainMLP",
+    "reduction": 9.64399898162327e-06
+  },
+  "edgeTR_cloudFR|bert|OOD|0.0": {
+    "best_safe": "PlainMLP",
+    "reduction": 1.0302154215380277e-05
+  },
+  "edgeTR_cloudFR|bert|OOD|0.001": {
+    "best_safe": "PlainMLP",
+    "reduction": 1.0302154215380277e-05
+  },
+  "edgeTR_cloudFR|bert|OOD|0.01": {
+    "best_safe": "PlainMLP",
+    "reduction": 1.0302154215380277e-05
+  },
+  "edgeTR_cloudFR|bert|OOD|0.05": {
+    "best_safe": "PlainMLP",
+    "reduction": 1.0302154215380277e-05
+  },
+  "edgeTR_cloudFR|resnet|ID|0.0": {
+    "best_safe": "PlainMLP",
+    "reduction": 5.238078485292341e-06
+  },
+  "edgeTR_cloudFR|resnet|ID|0.001": {
+    "best_safe": "PlainMLP",
+    "reduction": 5.238078485292341e-06
+  },
+  "edgeTR_cloudFR|resnet|ID|0.01": {
+    "best_safe": "PlainMLP",
+    "reduction": 5.238078485292341e-06
+  },
+  "edgeTR_cloudFR|resnet|ID|0.05": {
+    "best_safe": "PlainMLP",
+    "reduction": 5.238078485292341e-06
+  },
+  "edgeTR_cloudFR|resnet|OOD|0.0": {
+    "best_safe": "PlainMLP",
+    "reduction": 6.457023148387364e-06
+  },
+  "edgeTR_cloudFR|resnet|OOD|0.001": {
+    "best_safe": "PlainMLP",
+    "reduction": 6.457023148387364e-06
+  },
+  "edgeTR_cloudFR|resnet|OOD|0.01": {
+    "best_safe": "PlainMLP",
+    "reduction": 6.457023148387364e-06
+  },
+  "edgeTR_cloudFR|resnet|OOD|0.05": {
+    "best_safe": "PlainMLP",
+    "reduction": 6.457023148387364e-06
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "method": "Clover",
+  "scenario": "edgeFR_cloudTR",
+  "workload": "bert",
+  "budget": 12,
+  "best_index": 5,
+  "best_params": {
+    "rho_max": 0.8611112613561369,
+    "sa_temp": 0.41139717689537236
+  },
+  "best_score": 0.07429394990735967,
+  "all": {
+    "0": {
+      "params": {},
+      "score": 0.07670513803454491,
+      "summary": {
+        "gco2_per_req": 9.937709429305875e-05,
+        "sla_violation_rate": 0.020830510199812285,
+        "acc_mean": 0.9060814425470352,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "1": {
+      "params": {
+        "rho_max": 0.8245915691180349,
+        "sa_temp": 0.024822255917006025
+      },
+      "score": 0.08958159065536214,
+      "summary": {
+        "gco2_per_req": 0.00011605947671290089,
+        "sla_violation_rate": 0.014479318426355713,
+        "acc_mean": 0.9059587939682765,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "2": {
+      "params": {
+        "rho_max": 0.8357361969422406,
+        "sa_temp": 0.08129859479207904
+      },
+      "score": 0.08254722136009184,
+      "summary": {
+        "gco2_per_req": 0.00010694593883707504,
+        "sla_violation_rate": 0.01737686818584035,
+        "acc_mean": 0.9059812950096412,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "3": {
+      "params": {
+        "rho_max": 0.8902755119951983,
+        "sa_temp": 0.2831475721126178
+      },
+      "score": 0.17394619540921935,
+      "summary": {
+        "gco2_per_req": 8.290693485751625e-05,
+        "sla_violation_rate": 0.033657163660979185,
+        "acc_mean": 0.9060571124904093,
+        "thermal_violation_rate": 0.002199074074074074
+      }
+    },
+    "4": {
+      "params": {
+        "rho_max": 0.5006296736699914,
+        "sa_temp": 0.013156230045682633
+      },
+      "score": 0.4212195440387686,
+      "summary": {
+        "gco2_per_req": 0.0005457206051460079,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9059587939682765,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "5": {
+      "params": {
+        "rho_max": 0.8611112613561369,
+        "sa_temp": 0.41139717689537236
+      },
+      "score": 0.07429394990735967,
+      "summary": {
+        "gco2_per_req": 9.625322441923519e-05,
+        "sla_violation_rate": 0.024455257522857234,
+        "acc_mean": 0.9062956922777041,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "6": {
+      "params": {
+        "rho_max": 0.7363716878988382,
+        "sa_temp": 0.11133343592337598
+      },
+      "score": 0.16889890733379104,
+      "summary": {
+        "gco2_per_req": 0.00021882083873632553,
+        "sla_violation_rate": 0.002594993108952242,
+        "acc_mean": 0.905979486046165,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "7": {
+      "params": {
+        "rho_max": 0.5887001345218872,
+        "sa_temp": 0.10374372311575343
+      },
+      "score": 0.3328035161607152,
+      "summary": {
+        "gco2_per_req": 0.00043117119992235883,
+        "sla_violation_rate": 2.0607573720472627e-05,
+        "acc_mean": 0.9059950219339132,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "8": {
+      "params": {
+        "rho_max": 0.7199084641316937,
+        "sa_temp": 0.01746952474535371
+      },
+      "score": 0.1851639611919519,
+      "summary": {
+        "gco2_per_req": 0.00023989340091874647,
+        "sla_violation_rate": 0.001843128904120453,
+        "acc_mean": 0.9059587939682765,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "9": {
+      "params": {
+        "rho_max": 0.7341586670982925,
+        "sa_temp": 0.015791816195274037
+      },
+      "score": 0.16697273942819468,
+      "summary": {
+        "gco2_per_req": 0.00021632534789329353,
+        "sla_violation_rate": 0.0026521322906317346,
+        "acc_mean": 0.9059587939682765,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "10": {
+      "params": {
+        "rho_max": 0.7972926814588934,
+        "sa_temp": 0.3400624520330135
+      },
+      "score": 0.12027468724894862,
+      "summary": {
+        "gco2_per_req": 0.000155824619341979,
+        "sla_violation_rate": 0.008506868879004191,
+        "acc_mean": 0.9060995866075268,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "11": {
+      "params": {
+        "rho_max": 0.633840131220585,
+        "sa_temp": 0.6296659334856191
+      },
+      "score": 0.3043390314202993,
+      "summary": {
+        "gco2_per_req": 0.00039429338630343665,
+        "sla_violation_rate": 9.242184577666511e-05,
+        "acc_mean": 0.9066329773006415,
+        "thermal_violation_rate": 0.0
+      }
+    }
+  },
+  "protocol": "random search, tune split only, ID regime, tuning seed",
+  "split": "tune",
+  "days": [
+    4
+  ],
+  "hours": 24
+}

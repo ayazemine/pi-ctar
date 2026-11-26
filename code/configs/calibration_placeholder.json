@@ -1,0 +1,44 @@
+{
+  "placeholder": true,
+  "_comment": "PLACEHOLDER VALUES FOR SMOKE TESTS ONLY. Overwritten by env/calibrate_gpu.py with real fits. The orchestrator refuses placeholder data unless --allow-placeholder is passed.",
+  "devices": {
+    "placeholder_gpu_a": {
+      "R_th": 0.22,
+      "C_th": 1000.0,
+      "alpha": 0.3,
+      "P_idle": 30.0,
+      "p1": 250.0,
+      "beta": 2.5,
+      "T_slowdown": 86.0,
+      "T_throttle": 86.0,
+      "T_crit": 78.0,
+      "delta_c": 0.6,
+      "f_min": 0.6,
+      "k_throttle": 0.15,
+      "T_amb_calib": 25.0,
+      "gpu_index": 0,
+      "telemetry_csv": "data/synthetic/telemetry_calib_gpu0.csv",
+      "fit_rmse_T_val": null,
+      "ood_telemetry_csv": "data/synthetic/telemetry_ood_gpu0.csv"
+    },
+    "placeholder_gpu_b": {
+      "R_th": 0.28,
+      "C_th": 600.0,
+      "alpha": 0.2,
+      "P_idle": 20.0,
+      "p1": 180.0,
+      "beta": 2.5,
+      "T_slowdown": 83.0,
+      "T_throttle": 83.0,
+      "T_crit": 75.0,
+      "delta_c": 0.6,
+      "f_min": 0.6,
+      "k_throttle": 0.15,
+      "T_amb_calib": 25.0,
+      "gpu_index": 1,
+      "telemetry_csv": "data/synthetic/telemetry_calib_gpu1.csv",
+      "fit_rmse_T_val": null,
+      "ood_telemetry_csv": "data/synthetic/telemetry_ood_gpu1.csv"
+    }
+  }
+}

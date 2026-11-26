@@ -1,0 +1,185 @@
+{
+  "method": "MPC",
+  "scenario": "edgeTR_cloudDE",
+  "workload": "bert",
+  "budget": 12,
+  "best_index": 5,
+  "best_params": {
+    "horizon_steps": 7,
+    "w_thermal": 0.27576308461609883,
+    "w_lat": 0.7459436214302699
+  },
+  "best_score": 0.4974973220349344,
+  "all": {
+    "0": {
+      "params": {},
+      "score": 0.49749737263989674,
+      "summary": {
+        "gco2_per_req": 0.000644544088938583,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "1": {
+      "params": {
+        "horizon_steps": 12,
+        "w_thermal": 27.43033824520545,
+        "w_lat": 0.1042231886774993
+      },
+      "score": 0.4974973996836597,
+      "summary": {
+        "gco2_per_req": 0.000644544123975748,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "2": {
+      "params": {
+        "horizon_steps": 7,
+        "w_thermal": 22.65025427091774,
+        "w_lat": 90.2269632946008
+      },
+      "score": 0.4974973447380865,
+      "summary": {
+        "gco2_per_req": 0.0006445440527897551,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "3": {
+      "params": {
+        "horizon_steps": 10,
+        "w_thermal": 2.442352029773476,
+        "w_lat": 1.8550773419817346
+      },
+      "score": 0.49749737772403463,
+      "summary": {
+        "gco2_per_req": 0.000644544095525454,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "4": {
+      "params": {
+        "horizon_steps": 6,
+        "w_thermal": 0.5424875439217196,
+        "w_lat": 0.18643332353849254
+      },
+      "score": 0.4974973295401387,
+      "summary": {
+        "gco2_per_req": 0.0006445440330997066,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "5": {
+      "params": {
+        "horizon_steps": 7,
+        "w_thermal": 0.27576308461609883,
+        "w_lat": 0.7459436214302699
+      },
+      "score": 0.4974973220349344,
+      "summary": {
+        "gco2_per_req": 0.0006445440233761677,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "6": {
+      "params": {
+        "horizon_steps": 20,
+        "w_thermal": 0.1588560616200301,
+        "w_lat": 0.29661530569985567
+      },
+      "score": 0.4974974770262961,
+      "summary": {
+        "gco2_per_req": 0.0006445442241787679,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "7": {
+      "params": {
+        "horizon_steps": 17,
+        "w_thermal": 1.8821754403828308,
+        "w_lat": 56.83696465792597
+      },
+      "score": 0.49749742626526133,
+      "summary": {
+        "gco2_per_req": 0.0006445441584141495,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "8": {
+      "params": {
+        "horizon_steps": 13,
+        "w_thermal": 77.90699369946277,
+        "w_lat": 14.985931105572524
+      },
+      "score": 0.4974973777286268,
+      "summary": {
+        "gco2_per_req": 0.0006445440955314035,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "9": {
+      "params": {
+        "horizon_steps": 15,
+        "w_thermal": 0.39425170505483187,
+        "w_lat": 2.5936405137601755
+      },
+      "score": 0.4974974057450305,
+      "summary": {
+        "gco2_per_req": 0.0006445441318286955,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "10": {
+      "params": {
+        "horizon_steps": 5,
+        "w_thermal": 8.523476880212165,
+        "w_lat": 79.93956296752702
+      },
+      "score": 0.497497332674914,
+      "summary": {
+        "gco2_per_req": 0.0006445440371610363,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "11": {
+      "params": {
+        "horizon_steps": 19,
+        "w_thermal": 3.1421127997826166,
+        "w_lat": 1.1935811006068677
+      },
+      "score": 0.49749747173270337,
+      "summary": {
+        "gco2_per_req": 0.0006445442173205329,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    }
+  },
+  "protocol": "random search, tune split only, ID regime, tuning seed",
+  "split": "tune",
+  "days": [
+    4
+  ],
+  "hours": 24
+}

@@ -1,0 +1,38 @@
+{
+  "devices": {
+    "nvidia_geforce_rtx_3090": {
+      "R_th": 0.07195388807497205,
+      "C_th": 291.6315200097551,
+      "R_jc": 0.06676539778074406,
+      "T_amb_offset": 10.109229661014473,
+      "P_idle": 28.680426687874565,
+      "p1": 520.7446268790254,
+      "beta": 1.444485954238826,
+      "alpha": 0.9999999999999999,
+      "fit_loss": 0.1866754275371273,
+      "fit_rmse_T_train": 1.9136348237377807,
+      "fit_rmse_T_val": 2.860396742867436,
+      "fit_rmse_P_val": 40.11687588769389,
+      "delta_c": 5.252553712681717,
+      "delta_p99": 4.250713959031967,
+      "one_step_rmse_val": 1.4057804434615382,
+      "alpha_R": 0.07195388807497204,
+      "delta_step_s": 10.0,
+      "n_train": 1050,
+      "n_val": 451,
+      "val_frac": 0.3,
+      "thermal_model": "rc_junction",
+      "throttle_observed": false,
+      "T_slowdown": 95.0,
+      "T_throttle": 95.0,
+      "T_crit": 87.0,
+      "T_amb_calib": 25.0,
+      "gpu_index": 3,
+      "name": "NVIDIA GeForce RTX 3090",
+      "telemetry_csv": "data/telemetry_calib_gpu3.csv",
+      "calibrated_at": "2026-11-24 19:31:35",
+      "ood_telemetry_csv": "data/telemetry_ood_gpu3.csv"
+    }
+  },
+  "placeholder": false
+}

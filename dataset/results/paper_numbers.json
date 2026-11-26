@@ -1,0 +1,6707 @@
+{
+ "ablPropDE": {
+  "text": "4.0",
+  "value": 0.03982923289475937,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "ablPropNoCBF": {
+  "text": "-5.2",
+  "value": -0.05199939431486178,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "ablPropNoEE": {
+  "text": "14.0",
+  "value": 0.14029942651164085,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "ablPropNoEEFRTRBert": {
+  "text": "131",
+  "value": 1.3122351729335469,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "ablPropNoEEFRTRResnet": {
+  "text": "3",
+  "value": 0.02987075560226926,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "ablPropNoEETRDEBert": {
+  "text": "12",
+  "value": 0.12447000195129676,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "ablPropNoEETRDEResnet": {
+  "text": "1",
+  "value": 0.01199940360220264,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "ablPropNoEETRFRBert": {
+  "text": "6",
+  "value": 0.06424817292217089,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "ablPropNoEETRFRResnet": {
+  "text": "0",
+  "value": 0.002829910135542235,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "ablThermPropDE": {
+  "text": "0.0",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "ablThermPropNoCBF": {
+  "text": "11.3",
+  "value": 0.11280606995884775,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "ablThermPropNoEE": {
+  "text": "0.0",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "accBertFour": {
+  "text": "92.4",
+  "value": 0.9243119266055045,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "accBertOne": {
+  "text": "72.9",
+  "value": 0.7293577981651376,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "accBertThree": {
+  "text": "90.1",
+  "value": 0.9013761467889908,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "accBertTwo": {
+  "text": "80.5",
+  "value": 0.805045871559633,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "accDrop": {
+  "text": "2",
+  "value": 0.02,
+  "source": "configs/experiments.yaml"
+ },
+ "accResnetFour": {
+  "text": "80.3",
+  "value": 0.80342,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "accResnetOne": {
+  "text": "18.9",
+  "value": 0.1885,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "accResnetThree": {
+  "text": "59.4",
+  "value": 0.5942,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "accResnetTwo": {
+  "text": "35.5",
+  "value": 0.35542,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "arRho": {
+  "text": "0.8",
+  "value": 0.8,
+  "source": "configs/experiments.yaml"
+ },
+ "attPropThermMax": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results"
+ },
+ "batchBert": {
+  "text": "32",
+  "value": 32,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "batchResnet": {
+  "text": "32",
+  "value": 32,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "bestFRTRBertIDFive": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestFRTRBertIDOne": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestFRTRBertIDTenth": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestFRTRBertIDZero": {
+  "text": "Latency-Greedy",
+  "value": "LatencyGreedy",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestFRTRBertOODFive": {
+  "text": "Standard MPC",
+  "value": "MPC",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestFRTRBertOODOne": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestFRTRBertOODTenth": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestFRTRBertOODZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestFRTRResnetIDFive": {
+  "text": "FLOP-Static",
+  "value": "FlopStatic",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestFRTRResnetIDOne": {
+  "text": "Latency-Greedy",
+  "value": "LatencyGreedy",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestFRTRResnetIDTenth": {
+  "text": "Latency-Greedy",
+  "value": "LatencyGreedy",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestFRTRResnetIDZero": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestFRTRResnetOODFive": {
+  "text": "Standard MPC",
+  "value": "MPC",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestFRTRResnetOODOne": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestFRTRResnetOODTenth": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestFRTRResnetOODZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEBertIDFive": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEBertIDOne": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEBertIDTenth": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEBertIDZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEBertOODFive": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEBertOODOne": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEBertOODTenth": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEBertOODZero": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEResnetIDFive": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEResnetIDOne": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEResnetIDTenth": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEResnetIDZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEResnetOODFive": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEResnetOODOne": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEResnetOODTenth": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRDEResnetOODZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRBertIDFive": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRBertIDOne": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRBertIDTenth": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRBertIDZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRBertOODFive": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRBertOODOne": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRBertOODTenth": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRBertOODZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRResnetIDFive": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRResnetIDOne": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRResnetIDTenth": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRResnetIDZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRResnetOODFive": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRResnetOODOne": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRResnetOODTenth": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestTRFRResnetOODZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "bestattFRTRBertIDFive": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattFRTRBertIDOne": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattFRTRBertIDTenth": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattFRTRBertIDZero": {
+  "text": "Latency-Greedy",
+  "value": "LatencyGreedy",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattFRTRBertOODFive": {
+  "text": "Standard MPC",
+  "value": "MPC",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattFRTRBertOODOne": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattFRTRBertOODTenth": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattFRTRBertOODZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattFRTRResnetIDFive": {
+  "text": "FLOP-Static",
+  "value": "FlopStatic",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattFRTRResnetIDOne": {
+  "text": "Latency-Greedy",
+  "value": "LatencyGreedy",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattFRTRResnetIDTenth": {
+  "text": "Latency-Greedy",
+  "value": "LatencyGreedy",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattFRTRResnetIDZero": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattFRTRResnetOODFive": {
+  "text": "Standard MPC",
+  "value": "MPC",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattFRTRResnetOODOne": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattFRTRResnetOODTenth": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattFRTRResnetOODZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEBertIDFive": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEBertIDOne": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEBertIDTenth": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEBertIDZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEBertOODFive": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEBertOODOne": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEBertOODTenth": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEBertOODZero": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEResnetIDFive": {
+  "text": "FLOP-Static",
+  "value": "FlopStatic",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEResnetIDOne": {
+  "text": "Latency-Greedy",
+  "value": "LatencyGreedy",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEResnetIDTenth": {
+  "text": "Latency-Greedy",
+  "value": "LatencyGreedy",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEResnetIDZero": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEResnetOODFive": {
+  "text": "Clover-like",
+  "value": "Clover",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEResnetOODOne": {
+  "text": "PPO",
+  "value": "PPO",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEResnetOODTenth": {
+  "text": "PPO",
+  "value": "PPO",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRDEResnetOODZero": {
+  "text": "PPO",
+  "value": "PPO",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRBertIDFive": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRBertIDOne": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRBertIDTenth": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRBertIDZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRBertOODFive": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRBertOODOne": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRBertOODTenth": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRBertOODZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRResnetIDFive": {
+  "text": "FLOP-Static",
+  "value": "FlopStatic",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRResnetIDOne": {
+  "text": "Latency-Greedy",
+  "value": "LatencyGreedy",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRResnetIDTenth": {
+  "text": "Latency-Greedy",
+  "value": "LatencyGreedy",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRResnetIDZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRResnetOODFive": {
+  "text": "Standard MPC",
+  "value": "MPC",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRResnetOODOne": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRResnetOODTenth": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bestattTRFRResnetOODZero": {
+  "text": "Plain-MLP",
+  "value": "PlainMLP",
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "bwCloud": {
+  "text": "1000",
+  "value": 1000.0,
+  "source": "configs/experiments.yaml"
+ },
+ "calAlpha": {
+  "text": "1.00",
+  "value": 0.9999999999999999,
+  "source": "configs/calibration.json"
+ },
+ "calBeta": {
+  "text": "1.44",
+  "value": 1.444485954238826,
+  "source": "configs/calibration.json"
+ },
+ "calCth": {
+  "text": "291.6",
+  "value": 291.6315200097551,
+  "source": "configs/calibration.json"
+ },
+ "calDelta": {
+  "text": "5.25",
+  "value": 5.252553712681717,
+  "source": "configs/calibration.json"
+ },
+ "calDeltaPnn": {
+  "text": "4.25",
+  "value": 4.250713959031967,
+  "source": "configs/calibration.json"
+ },
+ "calNtrain": {
+  "text": "1050",
+  "value": 1050.0,
+  "source": "configs/calibration.json"
+ },
+ "calNval": {
+  "text": "451",
+  "value": 451.0,
+  "source": "configs/calibration.json"
+ },
+ "calOneStepRmse": {
+  "text": "1.41",
+  "value": 1.4057804434615382,
+  "source": "configs/calibration.json"
+ },
+ "calPidle": {
+  "text": "28.7",
+  "value": 28.680426687874565,
+  "source": "configs/calibration.json"
+ },
+ "calPone": {
+  "text": "521",
+  "value": 520.7446268790254,
+  "source": "configs/calibration.json"
+ },
+ "calRjc": {
+  "text": "0.0668",
+  "value": 0.06676539778074406,
+  "source": "configs/calibration.json"
+ },
+ "calRmseTrain": {
+  "text": "1.91",
+  "value": 1.9136348237377807,
+  "source": "configs/calibration.json"
+ },
+ "calRmseVal": {
+  "text": "2.86",
+  "value": 2.860396742867436,
+  "source": "configs/calibration.json"
+ },
+ "calRth": {
+  "text": "0.0720",
+  "value": 0.07195388807497205,
+  "source": "configs/calibration.json"
+ },
+ "calTambOff": {
+  "text": "10.1",
+  "value": 10.109229661014473,
+  "source": "configs/calibration.json"
+ },
+ "calTauSec": {
+  "text": "21",
+  "value": 20.98402174991589,
+  "source": "configs/calibration.json (R_th C_th)"
+ },
+ "calTslow": {
+  "text": "95",
+  "value": 95.0,
+  "source": "configs/calibration.json"
+ },
+ "carbFRTRBertIDCarbonOnly": {
+  "text": "190",
+  "value": 189.79430346025887,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertIDCloudOnly": {
+  "text": "1234",
+  "value": 1234.2781247764835,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertIDClover": {
+  "text": "106",
+  "value": 106.46936628459349,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertIDFlopStatic": {
+  "text": "158",
+  "value": 157.5260844108993,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertIDGreenScale": {
+  "text": "1234",
+  "value": 1234.2782064556284,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertIDLatencyGreedy": {
+  "text": "439",
+  "value": 439.00767381174,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertIDLocalOnly": {
+  "text": "105",
+  "value": 105.21160697905634,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertIDMPC": {
+  "text": "968",
+  "value": 967.7237859556425,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertIDOracle": {
+  "text": "83",
+  "value": 83.20946285642862,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertIDOracleRob": {
+  "text": "83",
+  "value": 83.21927868951877,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertIDPPO": {
+  "text": "694",
+  "value": 693.9488671723084,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertIDPlainMLP": {
+  "text": "593",
+  "value": 592.7279459835972,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertIDProp": {
+  "text": "86",
+  "value": 86.06125186907279,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertIDPropDE": {
+  "text": "156",
+  "value": 156.28091462804161,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertIDPropNoCBF": {
+  "text": "85",
+  "value": 84.84272596671636,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertIDPropNoEE": {
+  "text": "190",
+  "value": 189.7695784521507,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODCarbonOnly": {
+  "text": "190",
+  "value": 189.794302891208,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODCloudOnly": {
+  "text": "1234",
+  "value": 1234.2781246684453,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODClover": {
+  "text": "106",
+  "value": 106.46936479631161,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODFlopStatic": {
+  "text": "158",
+  "value": 157.52608430346947,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODGreenScale": {
+  "text": "1234",
+  "value": 1234.2782033338647,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODLatencyGreedy": {
+  "text": "439",
+  "value": 439.00767405161577,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODLocalOnly": {
+  "text": "105",
+  "value": 105.21160622806063,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODMPC": {
+  "text": "447",
+  "value": 447.3876377445015,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODOracle": {
+  "text": "85",
+  "value": 85.02514792546914,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODOracleRob": {
+  "text": "173",
+  "value": 173.22205107547674,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODPPO": {
+  "text": "725",
+  "value": 724.672651664572,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODPlainMLP": {
+  "text": "569",
+  "value": 568.6034938562257,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODProp": {
+  "text": "195",
+  "value": 194.94220109226143,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODPropDE": {
+  "text": "310",
+  "value": 309.60434092495973,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODPropNoCBF": {
+  "text": "85",
+  "value": 84.84272881158209,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRBertOODPropNoEE": {
+  "text": "460",
+  "value": 459.9764892008237,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDCarbonOnly": {
+  "text": "61",
+  "value": 60.89062166664235,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDCloudOnly": {
+  "text": "604",
+  "value": 604.0310148710253,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDClover": {
+  "text": "110",
+  "value": 110.21549273123993,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDFlopStatic": {
+  "text": "54",
+  "value": 53.720610252154145,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDGreenScale": {
+  "text": "602",
+  "value": 602.0261662899619,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDLatencyGreedy": {
+  "text": "77",
+  "value": 76.64103614534831,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDLocalOnly": {
+  "text": "45",
+  "value": 45.22837874849139,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDMPC": {
+  "text": "465",
+  "value": 464.7996353582582,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDOracle": {
+  "text": "69",
+  "value": 68.84613231359909,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDOracleRob": {
+  "text": "69",
+  "value": 69.0823539167599,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDPPO": {
+  "text": "231",
+  "value": 231.48645193355748,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDPlainMLP": {
+  "text": "310",
+  "value": 309.6586833057185,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDProp": {
+  "text": "68",
+  "value": 68.47547627242612,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDPropDE": {
+  "text": "167",
+  "value": 167.1143549855314,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDPropNoCBF": {
+  "text": "51",
+  "value": 50.834344249671425,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetIDPropNoEE": {
+  "text": "71",
+  "value": 71.23201232163255,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODCarbonOnly": {
+  "text": "61",
+  "value": 60.89061280483858,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODCloudOnly": {
+  "text": "604",
+  "value": 604.0310137156672,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODClover": {
+  "text": "110",
+  "value": 110.21548337149665,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODFlopStatic": {
+  "text": "54",
+  "value": 53.72060116776129,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODGreenScale": {
+  "text": "602",
+  "value": 602.0261579451137,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODLatencyGreedy": {
+  "text": "77",
+  "value": 76.64103111904565,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODLocalOnly": {
+  "text": "45",
+  "value": 45.228371645658456,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODMPC": {
+  "text": "199",
+  "value": 198.92321074782035,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODOracle": {
+  "text": "108",
+  "value": 108.12786599486441,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODOracleRob": {
+  "text": "188",
+  "value": 188.11386052906118,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODPPO": {
+  "text": "231",
+  "value": 231.48641634835056,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODPlainMLP": {
+  "text": "343",
+  "value": 342.7515387614075,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODProp": {
+  "text": "198",
+  "value": 198.17333078341386,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODPropDE": {
+  "text": "239",
+  "value": 239.15824288014642,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODPropNoCBF": {
+  "text": "51",
+  "value": 50.83432853101612,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbFRTRResnetOODPropNoEE": {
+  "text": "203",
+  "value": 203.38179608140908,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDCarbonOnly": {
+  "text": "1293",
+  "value": 1293.302753852399,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDCloudOnly": {
+  "text": "1290",
+  "value": 1290.0687761280017,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDClover": {
+  "text": "1069",
+  "value": 1068.911786153706,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDFlopStatic": {
+  "text": "1290",
+  "value": 1290.06879835808,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDGreenScale": {
+  "text": "1290",
+  "value": 1290.0701309584476,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDLatencyGreedy": {
+  "text": "1642",
+  "value": 1642.398865768305,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDLocalOnly": {
+  "text": "1791",
+  "value": 1791.4080674435577,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDMPC": {
+  "text": "1290",
+  "value": 1290.072221747519,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDOracle": {
+  "text": "1043",
+  "value": 1042.5706638298323,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDOracleRob": {
+  "text": "1043",
+  "value": 1042.5706638298323,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDPPO": {
+  "text": "1308",
+  "value": 1307.7645542878388,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDPlainMLP": {
+  "text": "1047",
+  "value": 1046.9073907871164,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDProp": {
+  "text": "1164",
+  "value": 1163.703113481068,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDPropDE": {
+  "text": "1060",
+  "value": 1060.1374449154857,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDPropNoCBF": {
+  "text": "1164",
+  "value": 1163.7071376574788,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertIDPropNoEE": {
+  "text": "1304",
+  "value": 1304.1099030165544,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODCarbonOnly": {
+  "text": "1293",
+  "value": 1293.3027966092372,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODCloudOnly": {
+  "text": "1290",
+  "value": 1290.0687784054655,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODClover": {
+  "text": "1069",
+  "value": 1068.9118366302678,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODFlopStatic": {
+  "text": "1290",
+  "value": 1290.0688046956338,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODGreenScale": {
+  "text": "1290",
+  "value": 1290.0701615530572,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODLatencyGreedy": {
+  "text": "1642",
+  "value": 1642.3989007541654,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODLocalOnly": {
+  "text": "1791",
+  "value": 1791.4081132274437,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODMPC": {
+  "text": "1290",
+  "value": 1290.0733242087535,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODOracle": {
+  "text": "1043",
+  "value": 1042.5706638298402,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODOracleRob": {
+  "text": "1043",
+  "value": 1042.5706638298402,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODPPO": {
+  "text": "1308",
+  "value": 1307.7645870814986,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODPlainMLP": {
+  "text": "1098",
+  "value": 1097.8800894792082,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODProp": {
+  "text": "1154",
+  "value": 1153.7740835861885,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODPropDE": {
+  "text": "1057",
+  "value": 1057.3380427360703,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODPropNoCBF": {
+  "text": "1164",
+  "value": 1163.7072185674194,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEBertOODPropNoEE": {
+  "text": "1302",
+  "value": 1301.8236852917491,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDCarbonOnly": {
+  "text": "696",
+  "value": 696.3035924243943,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDCloudOnly": {
+  "text": "685",
+  "value": 685.3018930883215,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDClover": {
+  "text": "694",
+  "value": 693.5415016951978,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDFlopStatic": {
+  "text": "685",
+  "value": 685.3019170043152,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDGreenScale": {
+  "text": "685",
+  "value": 685.3033004509123,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDLatencyGreedy": {
+  "text": "765",
+  "value": 765.024446070406,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDLocalOnly": {
+  "text": "770",
+  "value": 770.1120099905338,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDMPC": {
+  "text": "685",
+  "value": 685.3034916470532,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDOracle": {
+  "text": "670",
+  "value": 669.5181763970197,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDOracleRob": {
+  "text": "670",
+  "value": 669.5181763970197,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDPPO": {
+  "text": "688",
+  "value": 688.2907175104933,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDPlainMLP": {
+  "text": "677",
+  "value": 677.2701549909355,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDProp": {
+  "text": "681",
+  "value": 680.8310975369486,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDPropDE": {
+  "text": "729",
+  "value": 728.896459704778,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDPropNoCBF": {
+  "text": "681",
+  "value": 681.126983720065,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetIDPropNoEE": {
+  "text": "689",
+  "value": 689.0377961721857,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODCarbonOnly": {
+  "text": "696",
+  "value": 696.303554639438,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODCloudOnly": {
+  "text": "685",
+  "value": 685.3018893210622,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODClover": {
+  "text": "694",
+  "value": 693.5414791870238,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODFlopStatic": {
+  "text": "685",
+  "value": 685.3019096637872,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODGreenScale": {
+  "text": "685",
+  "value": 685.3032693160746,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODLatencyGreedy": {
+  "text": "765",
+  "value": 765.0244084897427,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODLocalOnly": {
+  "text": "770",
+  "value": 770.1119805259956,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODMPC": {
+  "text": "685",
+  "value": 685.3039071215695,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODOracle": {
+  "text": "670",
+  "value": 669.64858079625,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODOracleRob": {
+  "text": "670",
+  "value": 670.0021269059155,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODPPO": {
+  "text": "688",
+  "value": 688.2907030373783,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODPlainMLP": {
+  "text": "677",
+  "value": 677.2699846647569,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODProp": {
+  "text": "680",
+  "value": 679.8296464891725,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODPropDE": {
+  "text": "710",
+  "value": 709.9884969725456,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODPropNoCBF": {
+  "text": "681",
+  "value": 681.1268768431884,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRDEResnetOODPropNoEE": {
+  "text": "688",
+  "value": 687.9500652871784,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDCarbonOnly": {
+  "text": "264",
+  "value": 263.6266061676342,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDCloudOnly": {
+  "text": "264",
+  "value": 263.62518275856985,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDClover": {
+  "text": "249",
+  "value": 249.04034526074813,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDFlopStatic": {
+  "text": "264",
+  "value": 263.6252097493396,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDGreenScale": {
+  "text": "264",
+  "value": 263.6266362771826,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDLatencyGreedy": {
+  "text": "1339",
+  "value": 1339.0861691911969,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDLocalOnly": {
+  "text": "1791",
+  "value": 1791.408211611834,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDMPC": {
+  "text": "264",
+  "value": 263.63109829171253,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDOracle": {
+  "text": "247",
+  "value": 247.00270160872205,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDOracleRob": {
+  "text": "247",
+  "value": 247.00270160872205,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDPPO": {
+  "text": "318",
+  "value": 317.59310090598393,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDPlainMLP": {
+  "text": "248",
+  "value": 247.71457784419144,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDProp": {
+  "text": "248",
+  "value": 247.71218888505499,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDPropDE": {
+  "text": "248",
+  "value": 247.7364266411762,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDPropNoCBF": {
+  "text": "248",
+  "value": 247.71229864525785,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertIDPropNoEE": {
+  "text": "264",
+  "value": 263.6272725406269,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODCarbonOnly": {
+  "text": "264",
+  "value": 263.62658880410004,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODCloudOnly": {
+  "text": "264",
+  "value": 263.6251965115907,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODClover": {
+  "text": "249",
+  "value": 249.04039620327464,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODFlopStatic": {
+  "text": "264",
+  "value": 263.62522199580053,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODGreenScale": {
+  "text": "264",
+  "value": 263.6267422052721,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODLatencyGreedy": {
+  "text": "1339",
+  "value": 1339.08617986913,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODLocalOnly": {
+  "text": "1791",
+  "value": 1791.4082475662385,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODMPC": {
+  "text": "264",
+  "value": 263.6327946812575,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODOracle": {
+  "text": "247",
+  "value": 247.00270160872475,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODOracleRob": {
+  "text": "247",
+  "value": 247.00270160872475,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODPPO": {
+  "text": "318",
+  "value": 317.59318884708586,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODPlainMLP": {
+  "text": "248",
+  "value": 247.7148159311369,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODProp": {
+  "text": "248",
+  "value": 247.71226393490173,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODPropDE": {
+  "text": "248",
+  "value": 247.7370302110205,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODPropNoCBF": {
+  "text": "248",
+  "value": 247.71214215477468,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRBertOODPropNoEE": {
+  "text": "264",
+  "value": 263.6272961939783,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDCarbonOnly": {
+  "text": "186",
+  "value": 185.79196469147178,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDCloudOnly": {
+  "text": "186",
+  "value": 185.79071025336174,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDClover": {
+  "text": "186",
+  "value": 185.79187019345576,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDFlopStatic": {
+  "text": "186",
+  "value": 185.79073116377324,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDGreenScale": {
+  "text": "186",
+  "value": 185.79207208699714,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDLatencyGreedy": {
+  "text": "737",
+  "value": 736.9904661664483,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDLocalOnly": {
+  "text": "770",
+  "value": 770.1119673826446,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDMPC": {
+  "text": "186",
+  "value": 185.79501810030627,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDOracle": {
+  "text": "185",
+  "value": 184.72088124262712,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDOracleRob": {
+  "text": "185",
+  "value": 184.72088124262712,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDPPO": {
+  "text": "206",
+  "value": 206.43077900871538,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDPlainMLP": {
+  "text": "185",
+  "value": 185.26904410928177,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDProp": {
+  "text": "185",
+  "value": 185.26807365548783,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDPropDE": {
+  "text": "185",
+  "value": 185.2789147424716,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDPropNoCBF": {
+  "text": "185",
+  "value": 185.26804213067257,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetIDPropNoEE": {
+  "text": "186",
+  "value": 185.79259849429482,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODCarbonOnly": {
+  "text": "186",
+  "value": 185.7922006319826,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODCloudOnly": {
+  "text": "186",
+  "value": 185.79074195539692,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODClover": {
+  "text": "186",
+  "value": 185.79212153117243,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODFlopStatic": {
+  "text": "186",
+  "value": 185.79076791086058,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODGreenScale": {
+  "text": "186",
+  "value": 185.79234493664714,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODLatencyGreedy": {
+  "text": "737",
+  "value": 736.9906539846571,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODLocalOnly": {
+  "text": "770",
+  "value": 770.1121540729156,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODMPC": {
+  "text": "186",
+  "value": 185.79425410833426,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODOracle": {
+  "text": "185",
+  "value": 184.7208812426286,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODOracleRob": {
+  "text": "185",
+  "value": 184.7208812426286,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODPPO": {
+  "text": "206",
+  "value": 206.43098858134772,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODPlainMLP": {
+  "text": "185",
+  "value": 185.27005028347764,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODProp": {
+  "text": "185",
+  "value": 185.26885399047427,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODPropDE": {
+  "text": "185",
+  "value": 185.28147181911183,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODPropNoCBF": {
+  "text": "185",
+  "value": 185.26875605491256,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbTRFRResnetOODPropNoEE": {
+  "text": "186",
+  "value": 185.79291535880535,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "carbattFRTRBertIDCarbonOnly": {
+  "text": "193",
+  "value": 192.59228304276613,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertIDCloudOnly": {
+  "text": "1271",
+  "value": 1271.4179966935014,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertIDClover": {
+  "text": "107",
+  "value": 106.54687626536987,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertIDFlopStatic": {
+  "text": "159",
+  "value": 159.2616276443944,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertIDGreenScale": {
+  "text": "1271",
+  "value": 1271.4180715951077,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertIDLatencyGreedy": {
+  "text": "450",
+  "value": 450.00102432882693,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertIDLocalOnly": {
+  "text": "105",
+  "value": 105.21160218729108,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertIDMPC": {
+  "text": "1019",
+  "value": 1018.9207381162408,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertIDOracle": {
+  "text": "83",
+  "value": 83.20946285642862,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertIDOracleRob": {
+  "text": "83",
+  "value": 83.21927868951931,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertIDPPO": {
+  "text": "713",
+  "value": 713.3760507951521,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertIDPlainMLP": {
+  "text": "616",
+  "value": 615.5143121420117,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertIDProp": {
+  "text": "86",
+  "value": 86.15558469946461,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertIDPropDE": {
+  "text": "152",
+  "value": 151.59357368620547,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertIDPropNoCBF": {
+  "text": "85",
+  "value": 84.87943901729737,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertIDPropNoEE": {
+  "text": "193",
+  "value": 192.59018544126903,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODCarbonOnly": {
+  "text": "193",
+  "value": 192.59228211229242,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODCloudOnly": {
+  "text": "1271",
+  "value": 1271.4179967511989,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODClover": {
+  "text": "107",
+  "value": 106.54687794237404,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODFlopStatic": {
+  "text": "159",
+  "value": 159.2616298029746,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODGreenScale": {
+  "text": "1271",
+  "value": 1271.4180711601496,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODLatencyGreedy": {
+  "text": "450",
+  "value": 450.001024872628,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODLocalOnly": {
+  "text": "105",
+  "value": 105.21160236848877,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODMPC": {
+  "text": "458",
+  "value": 458.350179330011,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODOracle": {
+  "text": "85",
+  "value": 85.02514792540299,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODOracleRob": {
+  "text": "177",
+  "value": 176.99198394426853,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODPPO": {
+  "text": "745",
+  "value": 745.115885895007,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODPlainMLP": {
+  "text": "590",
+  "value": 590.365701148245,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODProp": {
+  "text": "200",
+  "value": 199.88424503341105,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODPropDE": {
+  "text": "345",
+  "value": 344.71367038975364,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODPropNoCBF": {
+  "text": "85",
+  "value": 84.87944005334056,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRBertOODPropNoEE": {
+  "text": "472",
+  "value": 471.68293719598205,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDCarbonOnly": {
+  "text": "119",
+  "value": 118.79135505924411,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDCloudOnly": {
+  "text": "2647",
+  "value": 2646.697137456656,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDClover": {
+  "text": "357",
+  "value": 356.6089496181949,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDFlopStatic": {
+  "text": "85",
+  "value": 85.30325015095924,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDGreenScale": {
+  "text": "119",
+  "value": 118.79135959685769,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDLatencyGreedy": {
+  "text": "192",
+  "value": 192.18450061890792,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDLocalOnly": {
+  "text": "45",
+  "value": 45.22836813115705,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDMPC": {
+  "text": "1875",
+  "value": 1875.4625537176769,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDOracle": {
+  "text": "160",
+  "value": 160.17227547031217,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDOracleRob": {
+  "text": "161",
+  "value": 161.28109473677756,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDPPO": {
+  "text": "912",
+  "value": 912.3751804740787,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDPlainMLP": {
+  "text": "1279",
+  "value": 1279.4898987685235,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDProp": {
+  "text": "159",
+  "value": 158.92597502893855,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDPropDE": {
+  "text": "433",
+  "value": 432.7173879039634,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDPropNoCBF": {
+  "text": "74",
+  "value": 74.20941662212728,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetIDPropNoEE": {
+  "text": "168",
+  "value": 168.0024947598883,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODCarbonOnly": {
+  "text": "119",
+  "value": 118.79135328660489,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODCloudOnly": {
+  "text": "2647",
+  "value": 2646.6971373477327,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODClover": {
+  "text": "357",
+  "value": 356.60894910159374,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODFlopStatic": {
+  "text": "85",
+  "value": 85.30324933180042,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODGreenScale": {
+  "text": "119",
+  "value": 118.79135778862381,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODLatencyGreedy": {
+  "text": "192",
+  "value": 192.18450110607134,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODLocalOnly": {
+  "text": "45",
+  "value": 45.22836677541039,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODMPC": {
+  "text": "762",
+  "value": 762.1897326144189,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODOracle": {
+  "text": "344",
+  "value": 344.1102829572727,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODOracleRob": {
+  "text": "717",
+  "value": 716.9178376064231,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODPPO": {
+  "text": "912",
+  "value": 912.3751798438096,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODPlainMLP": {
+  "text": "1435",
+  "value": 1435.3101572436105,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODProp": {
+  "text": "769",
+  "value": 768.9061239391503,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODPropDE": {
+  "text": "1038",
+  "value": 1038.2375852177483,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODPropNoCBF": {
+  "text": "74",
+  "value": 74.20941637593897,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattFRTRResnetOODPropNoEE": {
+  "text": "783",
+  "value": 783.3287976122564,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDCarbonOnly": {
+  "text": "1363",
+  "value": 1362.7416883286505,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDCloudOnly": {
+  "text": "1357",
+  "value": 1356.6467941478325,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDClover": {
+  "text": "1137",
+  "value": 1137.1847652047447,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDFlopStatic": {
+  "text": "1357",
+  "value": 1356.6468174406532,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDGreenScale": {
+  "text": "1357",
+  "value": 1356.6480763055727,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDLatencyGreedy": {
+  "text": "1662",
+  "value": 1662.0910988739245,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDLocalOnly": {
+  "text": "1791",
+  "value": 1791.4080202134098,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDMPC": {
+  "text": "1357",
+  "value": 1356.6504436433715,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDOracle": {
+  "text": "1109",
+  "value": 1109.1482131171338,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDOracleRob": {
+  "text": "1109",
+  "value": 1109.1482131171338,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDPPO": {
+  "text": "1372",
+  "value": 1371.9899989468543,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDPlainMLP": {
+  "text": "1113",
+  "value": 1113.4853795345682,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDProp": {
+  "text": "1263",
+  "value": 1262.7956201278255,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDPropDE": {
+  "text": "1132",
+  "value": 1132.485720767088,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDPropNoCBF": {
+  "text": "1263",
+  "value": 1262.802926499305,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertIDPropNoEE": {
+  "text": "1385",
+  "value": 1384.869152205407,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODCarbonOnly": {
+  "text": "1363",
+  "value": 1362.7416688360756,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODCloudOnly": {
+  "text": "1357",
+  "value": 1356.6467848397062,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODClover": {
+  "text": "1137",
+  "value": 1137.1847071782488,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODFlopStatic": {
+  "text": "1357",
+  "value": 1356.646808281716,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODGreenScale": {
+  "text": "1357",
+  "value": 1356.6480152019885,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODLatencyGreedy": {
+  "text": "1662",
+  "value": 1662.091068392178,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODLocalOnly": {
+  "text": "1791",
+  "value": 1791.4079905194633,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODMPC": {
+  "text": "1357",
+  "value": 1356.6511144393062,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODOracle": {
+  "text": "1109",
+  "value": 1109.1482131171413,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODOracleRob": {
+  "text": "1109",
+  "value": 1109.1482131171413,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODPPO": {
+  "text": "1372",
+  "value": 1371.9898250576075,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODPlainMLP": {
+  "text": "1155",
+  "value": 1154.715862301862,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODProp": {
+  "text": "1249",
+  "value": 1248.6506908938425,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODPropDE": {
+  "text": "1130",
+  "value": 1130.1543939938617,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODPropNoCBF": {
+  "text": "1263",
+  "value": 1262.8028516367735,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEBertOODPropNoEE": {
+  "text": "1380",
+  "value": 1380.2219330938328,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDCarbonOnly": {
+  "text": "871",
+  "value": 870.7216425999804,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDCloudOnly": {
+  "text": "4347",
+  "value": 4347.05909915292,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDClover": {
+  "text": "1761",
+  "value": 1761.3301673739004,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDFlopStatic": {
+  "text": "825",
+  "value": 824.9264839947123,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDGreenScale": {
+  "text": "871",
+  "value": 870.7216703112799,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDLatencyGreedy": {
+  "text": "971",
+  "value": 971.4356530607472,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDLocalOnly": {
+  "text": "770",
+  "value": 770.1118899752721,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDMPC": {
+  "text": "2805",
+  "value": 2805.2811500002504,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDOracle": {
+  "text": "915",
+  "value": 915.2993471242913,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDOracleRob": {
+  "text": "917",
+  "value": 916.843578921572,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDPPO": {
+  "text": "4221",
+  "value": 4220.652966202243,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDPlainMLP": {
+  "text": "4339",
+  "value": 4339.030016936361,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDProp": {
+  "text": "1187",
+  "value": 1187.4204474145874,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDPropDE": {
+  "text": "1451",
+  "value": 1451.299931506085,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDPropNoCBF": {
+  "text": "793",
+  "value": 792.8096748267801,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetIDPropNoEE": {
+  "text": "1243",
+  "value": 1243.3531446538427,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODCarbonOnly": {
+  "text": "871",
+  "value": 870.7217556977553,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODCloudOnly": {
+  "text": "4347",
+  "value": 4347.0591061890045,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODClover": {
+  "text": "1761",
+  "value": 1761.330273208584,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODFlopStatic": {
+  "text": "825",
+  "value": 824.9265610370396,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODGreenScale": {
+  "text": "871",
+  "value": 870.7218422642393,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODLatencyGreedy": {
+  "text": "971",
+  "value": 971.435705687217,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODLocalOnly": {
+  "text": "770",
+  "value": 770.1119708477805,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODMPC": {
+  "text": "1765",
+  "value": 1765.4816168324276,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODOracle": {
+  "text": "1170",
+  "value": 1170.4458380769013,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODOracleRob": {
+  "text": "1687",
+  "value": 1686.948982786356,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODPPO": {
+  "text": "4221",
+  "value": 4220.653008197021,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODPlainMLP": {
+  "text": "4339",
+  "value": 4339.030881735068,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODProp": {
+  "text": "2189",
+  "value": 2188.7697342077877,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODPropDE": {
+  "text": "2139",
+  "value": 2138.8344130792666,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODPropNoCBF": {
+  "text": "793",
+  "value": 792.8100440797936,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRDEResnetOODPropNoEE": {
+  "text": "2238",
+  "value": 2238.2177961607017,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDCarbonOnly": {
+  "text": "301",
+  "value": 300.76627366088763,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDCloudOnly": {
+  "text": "301",
+  "value": 300.7650306025056,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDClover": {
+  "text": "286",
+  "value": 286.1816953097133,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDFlopStatic": {
+  "text": "301",
+  "value": 300.76505270281217,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDGreenScale": {
+  "text": "301",
+  "value": 300.7663504935187,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDLatencyGreedy": {
+  "text": "1350",
+  "value": 1350.0794301249584,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDLocalOnly": {
+  "text": "1791",
+  "value": 1791.4080608268591,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDMPC": {
+  "text": "301",
+  "value": 300.77508869449156,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDOracle": {
+  "text": "284",
+  "value": 284.1422778449799,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDOracleRob": {
+  "text": "284",
+  "value": 284.1422778449799,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDPPO": {
+  "text": "353",
+  "value": 353.419735907937,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDPlainMLP": {
+  "text": "285",
+  "value": 284.8527735368794,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDProp": {
+  "text": "285",
+  "value": 284.85166498629985,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDPropDE": {
+  "text": "285",
+  "value": 284.8707728971539,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDPropNoCBF": {
+  "text": "285",
+  "value": 284.8515763734862,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertIDPropNoEE": {
+  "text": "301",
+  "value": 300.7668986725827,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODCarbonOnly": {
+  "text": "301",
+  "value": 300.7662220292848,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODCloudOnly": {
+  "text": "301",
+  "value": 300.76502382423996,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODClover": {
+  "text": "286",
+  "value": 286.18164921179874,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODFlopStatic": {
+  "text": "301",
+  "value": 300.76504895204425,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODGreenScale": {
+  "text": "301",
+  "value": 300.7663233517435,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODLatencyGreedy": {
+  "text": "1350",
+  "value": 1350.0793985031946,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODLocalOnly": {
+  "text": "1791",
+  "value": 1791.408014527015,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODMPC": {
+  "text": "301",
+  "value": 300.7716716041847,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODOracle": {
+  "text": "284",
+  "value": 284.1422778449826,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODOracleRob": {
+  "text": "284",
+  "value": 284.1422778449826,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODPPO": {
+  "text": "353",
+  "value": 353.41969998046574,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODPlainMLP": {
+  "text": "285",
+  "value": 284.85264233849364,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODProp": {
+  "text": "285",
+  "value": 284.85154888538915,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODPropDE": {
+  "text": "285",
+  "value": 284.870182925076,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODPropNoCBF": {
+  "text": "285",
+  "value": 284.85144865455356,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRBertOODPropNoEE": {
+  "text": "301",
+  "value": 300.7668533426259,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDCarbonOnly": {
+  "text": "811",
+  "value": 811.3212756577778,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDCloudOnly": {
+  "text": "2228",
+  "value": 2228.4568297865753,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDClover": {
+  "text": "882",
+  "value": 882.1424623405518,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDFlopStatic": {
+  "text": "793",
+  "value": 792.5346638956161,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDGreenScale": {
+  "text": "811",
+  "value": 811.3213554396161,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDLatencyGreedy": {
+  "text": "853",
+  "value": 852.5339794474189,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDLocalOnly": {
+  "text": "770",
+  "value": 770.1120240241696,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDMPC": {
+  "text": "1710",
+  "value": 1710.399560650854,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDOracle": {
+  "text": "819",
+  "value": 818.8788561195295,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDOracleRob": {
+  "text": "820",
+  "value": 819.5033190144701,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDPPO": {
+  "text": "2177",
+  "value": 2176.915452607858,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDPlainMLP": {
+  "text": "1560",
+  "value": 1560.2185868702552,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDProp": {
+  "text": "1383",
+  "value": 1383.293453495447,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDPropDE": {
+  "text": "988",
+  "value": 988.2306690707255,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDPropNoCBF": {
+  "text": "775",
+  "value": 774.8417510577245,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetIDPropNoEE": {
+  "text": "1406",
+  "value": 1406.2052822456083,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODCarbonOnly": {
+  "text": "811",
+  "value": 811.3211407000686,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODCloudOnly": {
+  "text": "2228",
+  "value": 2228.456822220159,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODClover": {
+  "text": "882",
+  "value": 882.1424000913811,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODFlopStatic": {
+  "text": "793",
+  "value": 792.5345669572677,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODGreenScale": {
+  "text": "811",
+  "value": 811.3212573727161,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODLatencyGreedy": {
+  "text": "853",
+  "value": 852.5338982798057,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODLocalOnly": {
+  "text": "770",
+  "value": 770.1119367959178,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODMPC": {
+  "text": "1175",
+  "value": 1175.0054772727426,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODOracle": {
+  "text": "922",
+  "value": 921.5513551294357,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODOracleRob": {
+  "text": "1130",
+  "value": 1129.6260630902705,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODPPO": {
+  "text": "2177",
+  "value": 2176.915421295514,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODPlainMLP": {
+  "text": "1581",
+  "value": 1581.1235311731018,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODProp": {
+  "text": "1814",
+  "value": 1813.730267897194,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODPropDE": {
+  "text": "1381",
+  "value": 1381.1575770725017,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODPropNoCBF": {
+  "text": "775",
+  "value": 774.8415452322156,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "carbattTRFRResnetOODPropNoEE": {
+  "text": "1827",
+  "value": 1826.596133829999,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "ciFracDElowerTR": {
+  "text": "90",
+  "value": 0.8990094500740066,
+  "source": "data/carbon_de.csv, data/carbon_tr.csv"
+ },
+ "ciHoursDE": {
+  "text": "8{,}783",
+  "value": 8783,
+  "source": "data/carbon_de.csv"
+ },
+ "ciHoursFR": {
+  "text": "8{,}784",
+  "value": 8784,
+  "source": "data/carbon_fr.csv"
+ },
+ "ciHoursTR": {
+  "text": "8{,}784",
+  "value": 8784,
+  "source": "data/carbon_tr.csv"
+ },
+ "ciMaxDE": {
+  "text": "571",
+  "value": 570.951520555931,
+  "source": "data/carbon_de.csv"
+ },
+ "ciMaxFR": {
+  "text": "61",
+  "value": 61.04308221811007,
+  "source": "data/carbon_fr.csv"
+ },
+ "ciMaxTR": {
+  "text": "636",
+  "value": 635.8241167577074,
+  "source": "data/carbon_tr.csv"
+ },
+ "ciMeanDE": {
+  "text": "277",
+  "value": 276.62230129463717,
+  "source": "data/carbon_de.csv"
+ },
+ "ciMeanFR": {
+  "text": "15",
+  "value": 15.248049650135968,
+  "source": "data/carbon_fr.csv"
+ },
+ "ciMeanTR": {
+  "text": "445",
+  "value": 445.4187017705514,
+  "source": "data/carbon_tr.csv"
+ },
+ "ciMinDE": {
+  "text": "64",
+  "value": 63.64473118260242,
+  "source": "data/carbon_de.csv"
+ },
+ "ciMinFR": {
+  "text": "3",
+  "value": 2.651060867883956,
+  "source": "data/carbon_fr.csv"
+ },
+ "ciMinTR": {
+  "text": "189",
+  "value": 189.19241829882188,
+  "source": "data/carbon_tr.csv"
+ },
+ "covID": {
+  "text": "99.76",
+  "value": 0.9975942261427426,
+  "source": "paper_assets/main/cbf_margin_coverage.json"
+ },
+ "covMaxErrID": {
+  "text": "8.28",
+  "value": 8.283051683282345,
+  "source": "paper_assets/main/cbf_margin_coverage.json"
+ },
+ "covMaxErrOOD": {
+  "text": "4.50",
+  "value": 4.50011445233153,
+  "source": "paper_assets/main/cbf_margin_coverage.json"
+ },
+ "covNID": {
+  "text": "1247",
+  "value": 1247,
+  "source": "paper_assets/main/cbf_margin_coverage.json"
+ },
+ "covNOOD": {
+  "text": "1427",
+  "value": 1427,
+  "source": "paper_assets/main/cbf_margin_coverage.json"
+ },
+ "covOOD": {
+  "text": "100.00",
+  "value": 1.0,
+  "source": "paper_assets/main/cbf_margin_coverage.json"
+ },
+ "ctrlPowerW": {
+  "text": "5",
+  "value": 5.0,
+  "source": "configs/experiments.yaml"
+ },
+ "deltaMaxID": {
+  "text": "12.35",
+  "value": 12.35430662859074,
+  "source": "runs/artifacts/cbf_check.json"
+ },
+ "deltaMaxOOD": {
+  "text": "9.21",
+  "value": 9.209132739250007,
+  "source": "runs/artifacts/cbf_check.json"
+ },
+ "diurnalAmp": {
+  "text": "1",
+  "value": 1.0,
+  "source": "configs/experiments.yaml"
+ },
+ "dsensBertIDCal": {
+  "text": "96",
+  "value": 95.6,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensBertIDFour": {
+  "text": "92",
+  "value": 92.25,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensBertIDOne": {
+  "text": "91",
+  "value": 90.9,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensBertIDOracle": {
+  "text": "87",
+  "value": 86.94711415007062,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensBertIDOracleRob": {
+  "text": "87",
+  "value": 86.97789865684271,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensBertIDTwoHalf": {
+  "text": "91",
+  "value": 91.1,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensBertOODCal": {
+  "text": "284",
+  "value": 284.5,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensBertOODFour": {
+  "text": "243",
+  "value": 243.0,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensBertOODOne": {
+  "text": "163",
+  "value": 163.14999999999998,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensBertOODOracle": {
+  "text": "111",
+  "value": 111.07610936816718,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensBertOODOracleRob": {
+  "text": "266",
+  "value": 265.78506720496875,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensBertOODTwoHalf": {
+  "text": "200",
+  "value": 199.8,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensResnetIDCal": {
+  "text": "107",
+  "value": 106.85,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensResnetIDFour": {
+  "text": "93",
+  "value": 92.55000000000001,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensResnetIDOne": {
+  "text": "70",
+  "value": 70.4,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensResnetIDOracle": {
+  "text": "121",
+  "value": 120.69846161575451,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensResnetIDOracleRob": {
+  "text": "121",
+  "value": 120.80133593653892,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensResnetIDTwoHalf": {
+  "text": "79",
+  "value": 78.55,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensResnetOODCal": {
+  "text": "269",
+  "value": 269.2,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensResnetOODFour": {
+  "text": "246",
+  "value": 246.45,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensResnetOODOne": {
+  "text": "192",
+  "value": 192.3,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensResnetOODOracle": {
+  "text": "164",
+  "value": 164.01033906932557,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensResnetOODOracleRob": {
+  "text": "257",
+  "value": 257.33639117218286,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dsensResnetOODTwoHalf": {
+  "text": "219",
+  "value": 219.25,
+  "source": "runs/delta_sensitivity_tuneday.csv (tuning day 4)"
+ },
+ "dtCtrl": {
+  "text": "10",
+  "value": 10.0,
+  "source": "configs/experiments.yaml"
+ },
+ "edgeFRTRBertIDProp": {
+  "text": "100",
+  "value": 99.76960266950755,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "edgeFRTRBertOODProp": {
+  "text": "87",
+  "value": 87.00066976252944,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "edgeFRTRResnetIDProp": {
+  "text": "96",
+  "value": 95.59610604445791,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "edgeFRTRResnetOODProp": {
+  "text": "72",
+  "value": 71.9336005566524,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "edgeTRDEBertIDProp": {
+  "text": "41",
+  "value": 40.805002310480305,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "edgeTRDEBertOODProp": {
+  "text": "37",
+  "value": 37.410140682223734,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "edgeTRDEResnetIDProp": {
+  "text": "22",
+  "value": 22.171987562118584,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "edgeTRDEResnetOODProp": {
+  "text": "16",
+  "value": 16.056234168374324,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "edgeTRFRBertIDProp": {
+  "text": "0",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "edgeTRFRBertOODProp": {
+  "text": "0",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "edgeTRFRResnetIDProp": {
+  "text": "0",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "edgeTRFRResnetOODProp": {
+  "text": "0",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "edgeattFRTRBertIDProp": {
+  "text": "100",
+  "value": 99.76898072246084,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "edgeattFRTRBertOODProp": {
+  "text": "87",
+  "value": 86.99934296039625,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "edgeattFRTRResnetIDProp": {
+  "text": "96",
+  "value": 95.70673312070625,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "edgeattFRTRResnetOODProp": {
+  "text": "72",
+  "value": 72.34434373041772,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "edgeattTRDEBertIDProp": {
+  "text": "60",
+  "value": 60.05072997568405,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "edgeattTRDEBertOODProp": {
+  "text": "54",
+  "value": 54.39699727187083,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "edgeattTRDEResnetIDProp": {
+  "text": "88",
+  "value": 88.26418554938216,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "edgeattTRDEResnetOODProp": {
+  "text": "60",
+  "value": 60.26959857025682,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "edgeattTRFRBertIDProp": {
+  "text": "0",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "edgeattTRFRBertOODProp": {
+  "text": "0",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "edgeattTRFRResnetIDProp": {
+  "text": "58",
+  "value": 57.697697359635804,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "edgeattTRFRResnetOODProp": {
+  "text": "28",
+  "value": 28.274088548286347,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "enBertFour": {
+  "text": "16.9",
+  "value": 16.865385,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "enBertOne": {
+  "text": "4.7",
+  "value": 4.68343,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "enBertThree": {
+  "text": "12.6",
+  "value": 12.57911,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "enBertTwo": {
+  "text": "8.6",
+  "value": 8.602975,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "enResnetFour": {
+  "text": "7.3",
+  "value": 7.297315,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "enResnetOne": {
+  "text": "2.4",
+  "value": 2.414985,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "enResnetThree": {
+  "text": "6.5",
+  "value": 6.54582,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "enResnetTwo": {
+  "text": "4.5",
+  "value": 4.52961,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "flopEnergyDev": {
+  "text": "7.3",
+  "value": 0.07257869353186563,
+  "source": "paper_assets/main/flop_energy_deviation.json"
+ },
+ "flopNedge": {
+  "text": "388{,}357",
+  "value": 388357,
+  "source": "paper_assets/main/flop_energy_deviation.json"
+ },
+ "flopSpearman": {
+  "text": "0.44",
+  "value": 0.4427570630956348,
+  "source": "paper_assets/main/flop_energy_deviation.json"
+ },
+ "gammaHiID": {
+  "text": "0.999",
+  "value": 0.999,
+  "source": "runs/artifacts/cbf_check.json"
+ },
+ "gammaHiOOD": {
+  "text": "0.999",
+  "value": 0.999,
+  "source": "runs/artifacts/cbf_check.json"
+ },
+ "gammaLoID": {
+  "text": "0.153",
+  "value": 0.15259754400319514,
+  "source": "runs/artifacts/cbf_check.json"
+ },
+ "gammaLoOOD": {
+  "text": "0.200",
+  "value": 0.20032020235606574,
+  "source": "runs/artifacts/cbf_check.json"
+ },
+ "gapFRTRBertIDOracle": {
+  "text": "3.4",
+  "value": 3.4272412232304816,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapFRTRBertIDOracleRob": {
+  "text": "3.4",
+  "value": 3.41504183202197,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapFRTRBertOODOracle": {
+  "text": "129.3",
+  "value": 129.27593288416594,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapFRTRBertOODOracleRob": {
+  "text": "12.5",
+  "value": 12.538905919847764,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapFRTRResnetIDOracle": {
+  "text": "-0.5",
+  "value": -0.5383832449506354,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapFRTRResnetIDOracleRob": {
+  "text": "-0.9",
+  "value": -0.8784843160744571,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapFRTRResnetOODOracle": {
+  "text": "83.3",
+  "value": 83.27683521732152,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapFRTRResnetOODOracleRob": {
+  "text": "5.3",
+  "value": 5.347543358081608,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRDEBertIDOracle": {
+  "text": "11.6",
+  "value": 11.618632084492141,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRDEBertIDOracleRob": {
+  "text": "11.6",
+  "value": 11.618632084492141,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRDEBertOODOracle": {
+  "text": "10.7",
+  "value": 10.66627170841803,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRDEBertOODOracleRob": {
+  "text": "10.7",
+  "value": 10.66627170841803,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRDEResnetIDOracle": {
+  "text": "1.7",
+  "value": 1.689710830676594,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRDEResnetIDOracleRob": {
+  "text": "1.7",
+  "value": 1.689710830676594,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRDEResnetOODOracle": {
+  "text": "1.5",
+  "value": 1.5203594818071098,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRDEResnetOODOracleRob": {
+  "text": "1.5",
+  "value": 1.4667893113475383,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRFRBertIDOracle": {
+  "text": "0.3",
+  "value": 0.28723867055382435,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRFRBertIDOracleRob": {
+  "text": "0.3",
+  "value": 0.28723867055382435,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRFRBertOODOracle": {
+  "text": "0.3",
+  "value": 0.2872690547737422,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRFRBertOODOracleRob": {
+  "text": "0.3",
+  "value": 0.2872690547737422,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRFRResnetIDOracle": {
+  "text": "0.3",
+  "value": 0.2962266145439152,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRFRResnetIDOracleRob": {
+  "text": "0.3",
+  "value": 0.2962266145439152,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRFRResnetOODOracle": {
+  "text": "0.3",
+  "value": 0.29664905459492186,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapTRFRResnetOODOracleRob": {
+  "text": "0.3",
+  "value": 0.29664905459492186,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "gapattFRTRBertIDOracle": {
+  "text": "3.5",
+  "value": 3.5406091349481583,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattFRTRBertIDOracleRob": {
+  "text": "3.5",
+  "value": 3.5283963718314437,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattFRTRBertOODOracle": {
+  "text": "135.1",
+  "value": 135.0883825674493,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattFRTRBertOODOracleRob": {
+  "text": "12.9",
+  "value": 12.934066605158145,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattFRTRResnetIDOracle": {
+  "text": "-0.8",
+  "value": -0.7780999787348475,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattFRTRResnetIDOracleRob": {
+  "text": "-1.5",
+  "value": -1.4602577640502212,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattFRTRResnetOODOracle": {
+  "text": "123.4",
+  "value": 123.44758701518477,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattFRTRResnetOODOracleRob": {
+  "text": "7.3",
+  "value": 7.251637998895499,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRDEBertIDOracle": {
+  "text": "13.9",
+  "value": 13.852738993185,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRDEBertIDOracleRob": {
+  "text": "13.9",
+  "value": 13.852738993185,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRDEBertOODOracle": {
+  "text": "12.6",
+  "value": 12.577442412736218,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRDEBertOODOracleRob": {
+  "text": "12.6",
+  "value": 12.577442412736218,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRDEResnetIDOracle": {
+  "text": "29.7",
+  "value": 29.730284539724906,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRDEResnetIDOracleRob": {
+  "text": "29.5",
+  "value": 29.51178093118989,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRDEResnetOODOracle": {
+  "text": "87.0",
+  "value": 87.00307720381504,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRDEResnetOODOracleRob": {
+  "text": "29.7",
+  "value": 29.747239338119623,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRFRBertIDOracle": {
+  "text": "0.2",
+  "value": 0.24965913087631186,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRFRBertIDOracleRob": {
+  "text": "0.2",
+  "value": 0.24965913087631186,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRFRBertOODOracle": {
+  "text": "0.2",
+  "value": 0.2496182707430572,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRFRBertOODOracleRob": {
+  "text": "0.2",
+  "value": 0.2496182707430572,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRFRResnetIDOracle": {
+  "text": "68.9",
+  "value": 68.92528646429376,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRFRResnetIDOracleRob": {
+  "text": "68.8",
+  "value": 68.79656511446319,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRFRResnetOODOracle": {
+  "text": "96.8",
+  "value": 96.81271779394737,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gapattTRFRResnetOODOracleRob": {
+  "text": "60.6",
+  "value": 60.56023556462997,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "gflopBertFour": {
+  "text": "715",
+  "value": 715149901824.0,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "gflopBertOne": {
+  "text": "179",
+  "value": 178778112000.0,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "gflopBertThree": {
+  "text": "536",
+  "value": 536334139392.0,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "gflopBertTwo": {
+  "text": "358",
+  "value": 357556125696.0,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "gflopResnetFour": {
+  "text": "262",
+  "value": 261707792384.0,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "gflopResnetOne": {
+  "text": "50",
+  "value": 50317623296.0,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "gflopResnetThree": {
+  "text": "210",
+  "value": 209850990592.0,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "gflopResnetTwo": {
+  "text": "116",
+  "value": 116100694016.0,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "latBertFour": {
+  "text": "52.6",
+  "value": 52.57322799996473,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "latBertOne": {
+  "text": "13.2",
+  "value": 13.232546499930322,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "latBertThree": {
+  "text": "39.7",
+  "value": 39.68660250015091,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "latBertTwo": {
+  "text": "26.5",
+  "value": 26.50136050011497,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "latResnetFour": {
+  "text": "23.2",
+  "value": 23.249428999843076,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "latResnetOne": {
+  "text": "7.3",
+  "value": 7.288244999945164,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "latResnetThree": {
+  "text": "19.2",
+  "value": 19.199714499991387,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "latResnetTwo": {
+  "text": "13.0",
+  "value": 12.988851999980398,
+  "source": "configs/accuracy_profiles.json"
+ },
+ "nReqPerRun": {
+  "text": "14.4",
+  "value": 14366311.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "nRuns": {
+  "text": "2{,}120",
+  "value": 2120,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "nSeeds": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "netAttr": {
+  "text": "0.003",
+  "value": 0.003,
+  "source": "configs/sens_network_attributional.yaml"
+ },
+ "netMarg": {
+  "text": "0.0001",
+  "value": 0.0001,
+  "source": "configs/experiments.yaml"
+ },
+ "noiseFRTRCarbonOnlyHigh": {
+  "text": "61",
+  "value": 60.89061799466139,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRCarbonOnlyLow": {
+  "text": "61",
+  "value": 60.89062166664235,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRCarbonOnlyMid": {
+  "text": "61",
+  "value": 60.89061675777736,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRCloudOnlyLow": {
+  "text": "604",
+  "value": 604.0310148710253,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRCloverHigh": {
+  "text": "110",
+  "value": 110.38605013261476,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRCloverLow": {
+  "text": "110",
+  "value": 110.21549273123993,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRCloverMid": {
+  "text": "110",
+  "value": 110.30584428636892,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRFlopStaticHigh": {
+  "text": "54",
+  "value": 53.720604265076794,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRFlopStaticLow": {
+  "text": "54",
+  "value": 53.720610252154145,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRFlopStaticMid": {
+  "text": "54",
+  "value": 53.720604729823215,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRGreenScaleLow": {
+  "text": "602",
+  "value": 602.0261662899619,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRLatencyGreedyLow": {
+  "text": "77",
+  "value": 76.64103614534831,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRLocalOnlyLow": {
+  "text": "45",
+  "value": 45.228378748491394,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRMPCHigh": {
+  "text": "399",
+  "value": 399.47384655910423,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRMPCLow": {
+  "text": "465",
+  "value": 464.7996353582582,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRMPCMid": {
+  "text": "492",
+  "value": 491.79232844511716,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTROracleLow": {
+  "text": "69",
+  "value": 68.8461323135991,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTROracleRobLow": {
+  "text": "69",
+  "value": 69.0823539167599,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRPPOLow": {
+  "text": "231",
+  "value": 231.48645193355742,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRPlainMLPLow": {
+  "text": "310",
+  "value": 309.6586833057185,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRPropDELow": {
+  "text": "167",
+  "value": 167.11435498553138,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRPropHigh": {
+  "text": "68",
+  "value": 68.48440215624225,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRPropLow": {
+  "text": "68",
+  "value": 68.47547627242612,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRPropMid": {
+  "text": "68",
+  "value": 68.47839350535908,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRPropNoCBFLow": {
+  "text": "51",
+  "value": 50.834344249671425,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseFRTRPropNoEELow": {
+  "text": "71",
+  "value": 71.23201232163255,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDECarbonOnlyHigh": {
+  "text": "715",
+  "value": 714.8117664214496,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDECarbonOnlyLow": {
+  "text": "696",
+  "value": 696.3035924243943,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDECarbonOnlyMid": {
+  "text": "707",
+  "value": 707.068656649148,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDECloudOnlyLow": {
+  "text": "685",
+  "value": 685.3018930883214,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDECloverHigh": {
+  "text": "707",
+  "value": 706.5836013764142,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDECloverLow": {
+  "text": "694",
+  "value": 693.5415016951977,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDECloverMid": {
+  "text": "701",
+  "value": 701.2149274638672,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEFlopStaticHigh": {
+  "text": "685",
+  "value": 685.301917369576,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEFlopStaticLow": {
+  "text": "685",
+  "value": 685.3019170043152,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEFlopStaticMid": {
+  "text": "685",
+  "value": 685.3019170568593,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEGreenScaleLow": {
+  "text": "685",
+  "value": 685.3033004509124,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDELatencyGreedyLow": {
+  "text": "765",
+  "value": 765.024446070406,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDELocalOnlyLow": {
+  "text": "770",
+  "value": 770.1120099905338,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEMPCHigh": {
+  "text": "687",
+  "value": 687.0430603884603,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEMPCLow": {
+  "text": "685",
+  "value": 685.3034916470533,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEMPCMid": {
+  "text": "685",
+  "value": 685.3034364718723,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEOracleLow": {
+  "text": "670",
+  "value": 669.5181763970197,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEOracleRobLow": {
+  "text": "670",
+  "value": 669.5181763970197,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEPPOLow": {
+  "text": "688",
+  "value": 688.2907175104933,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEPlainMLPLow": {
+  "text": "677",
+  "value": 677.2701549909355,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEPropDELow": {
+  "text": "729",
+  "value": 728.896459704778,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEPropHigh": {
+  "text": "699",
+  "value": 699.4525255795503,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEPropLow": {
+  "text": "681",
+  "value": 680.8310975369486,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEPropMid": {
+  "text": "692",
+  "value": 691.8583899135541,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEPropNoCBFLow": {
+  "text": "681",
+  "value": 681.126983720065,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "noiseTRDEPropNoEELow": {
+  "text": "689",
+  "value": 689.0377961721856,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "nseedsFRTRBertID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "nseedsFRTRBertOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "nseedsFRTRResnetID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "nseedsFRTRResnetOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "nseedsTRDEBertID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "nseedsTRDEBertOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "nseedsTRDEResnetID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "nseedsTRDEResnetOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "nseedsTRFRBertID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "nseedsTRFRBertOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "nseedsTRFRResnetID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "nseedsTRFRResnetOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "nseedsattFRTRBertID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "nseedsattFRTRBertOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "nseedsattFRTRResnetID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "nseedsattFRTRResnetOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "nseedsattTRDEBertID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "nseedsattTRDEBertOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "nseedsattTRDEResnetID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "nseedsattTRDEResnetOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "nseedsattTRFRBertID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "nseedsattTRFRBertOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "nseedsattTRFRResnetID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "nseedsattTRFRResnetOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "oodOffset": {
+  "text": "10",
+  "value": 10.0,
+  "source": "configs/experiments.yaml"
+ },
+ "oracleSlot": {
+  "text": "60",
+  "value": 60,
+  "source": "configs/experiments.yaml"
+ },
+ "outerPeriodMin": {
+  "text": "15",
+  "value": 900,
+  "source": "configs/experiments.yaml"
+ },
+ "peakUtil": {
+  "text": "120",
+  "value": 1.2,
+  "source": "configs/experiments.yaml"
+ },
+ "plantMismatch": {
+  "text": "5",
+  "value": 0.05,
+  "source": "configs/experiments.yaml"
+ },
+ "processNoise": {
+  "text": "0.05",
+  "value": 0.05,
+  "source": "configs/experiments.yaml"
+ },
+ "propAccLossMax": {
+  "text": "2.0",
+  "value": 0.020011580488931924,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "propCtrlFrac": {
+  "text": "0.050",
+  "value": 0.000500945986028139,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "propDecisionUs": {
+  "text": "9.8",
+  "value": 9.766918281241328,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "propSlaMax": {
+  "text": "3.8",
+  "value": 0.03772049783066275,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "propSlaMean": {
+  "text": "0.65",
+  "value": 0.006464816639383634,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "propThermMax": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "propTmax": {
+  "text": "75.6",
+  "value": 75.57231367670015,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "pue": {
+  "text": "1.15",
+  "value": 1.15,
+  "source": "configs/experiments.yaml"
+ },
+ "pvalFRTRBertID": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "pvalFRTRBertOOD": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "pvalFRTRResnetID": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "pvalFRTRResnetOOD": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "pvalTRDEBertID": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "pvalTRDEBertOOD": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "pvalTRDEResnetID": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "pvalTRDEResnetOOD": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "pvalTRFRBertID": {
+  "text": "nan",
+  "value": NaN,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "pvalTRFRBertOOD": {
+  "text": "nan",
+  "value": NaN,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "pvalTRFRResnetID": {
+  "text": "nan",
+  "value": NaN,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "pvalTRFRResnetOOD": {
+  "text": "nan",
+  "value": NaN,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "pvalattFRTRBertID": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "pvalattFRTRBertOOD": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "pvalattFRTRResnetID": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "pvalattFRTRResnetOOD": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "pvalattTRDEBertID": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "pvalattTRDEBertOOD": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "pvalattTRDEResnetID": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "pvalattTRDEResnetOOD": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "pvalattTRFRBertID": {
+  "text": "nan",
+  "value": NaN,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "pvalattTRFRBertOOD": {
+  "text": "nan",
+  "value": NaN,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "pvalattTRFRResnetID": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "pvalattTRFRResnetOOD": {
+  "text": "0.0195",
+  "value": 0.01953125,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redFRTRBertIDFive": {
+  "text": "19.2",
+  "value": 19.168062258367957,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redFRTRBertIDOne": {
+  "text": "19.2",
+  "value": 19.168062258367957,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redFRTRBertIDTenth": {
+  "text": "19.2",
+  "value": 19.168062258367957,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redFRTRBertIDZero": {
+  "text": "80.4",
+  "value": 80.39641286407706,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redFRTRBertOODFive": {
+  "text": "56.4",
+  "value": 56.42655615719294,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redFRTRBertOODOne": {
+  "text": "65.7",
+  "value": 65.7156167349275,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redFRTRBertOODTenth": {
+  "text": "65.7",
+  "value": 65.7156167349275,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redFRTRBertOODZero": {
+  "text": "65.7",
+  "value": 65.7156167349275,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redFRTRResnetIDFive": {
+  "text": "-27.5",
+  "value": -27.465931513092446,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redFRTRResnetIDOne": {
+  "text": "10.7",
+  "value": 10.654292117653997,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redFRTRResnetIDTenth": {
+  "text": "10.7",
+  "value": 10.654292117653997,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redFRTRResnetIDZero": {
+  "text": "37.9",
+  "value": 37.87127873265212,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redFRTRResnetOODFive": {
+  "text": "0.4",
+  "value": 0.3769695660890471,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redFRTRResnetOODOne": {
+  "text": "42.2",
+  "value": 42.18163644150286,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redFRTRResnetOODTenth": {
+  "text": "42.2",
+  "value": 42.18163644150286,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redFRTRResnetOODZero": {
+  "text": "42.2",
+  "value": 42.18163644150286,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEBertIDFive": {
+  "text": "-11.2",
+  "value": -11.156261167106551,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEBertIDOne": {
+  "text": "-11.2",
+  "value": -11.156261167106551,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEBertIDTenth": {
+  "text": "-11.2",
+  "value": -11.156261167106551,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEBertIDZero": {
+  "text": "-11.2",
+  "value": -11.156261167106551,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEBertOODFive": {
+  "text": "-7.9",
+  "value": -7.939125009921111,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEBertOODOne": {
+  "text": "-7.9",
+  "value": -7.939125009921111,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEBertOODTenth": {
+  "text": "-7.9",
+  "value": -7.939125009921111,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEBertOODZero": {
+  "text": "-7.9",
+  "value": -7.939125009921111,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEResnetIDFive": {
+  "text": "-0.5",
+  "value": -0.5257787486679932,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEResnetIDOne": {
+  "text": "-0.5",
+  "value": -0.5257787486679932,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEResnetIDTenth": {
+  "text": "-0.5",
+  "value": -0.5257787486679932,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEResnetIDZero": {
+  "text": "-0.5",
+  "value": -0.5257787486679932,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEResnetOODFive": {
+  "text": "-0.4",
+  "value": -0.37793817567195465,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEResnetOODOne": {
+  "text": "-0.4",
+  "value": -0.37793817567195465,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEResnetOODTenth": {
+  "text": "-0.4",
+  "value": -0.37793817567195465,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRDEResnetOODZero": {
+  "text": "-0.4",
+  "value": -0.37793817567195465,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRBertIDFive": {
+  "text": "0.0",
+  "value": 0.000964399898162327,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRBertIDOne": {
+  "text": "0.0",
+  "value": 0.000964399898162327,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRBertIDTenth": {
+  "text": "0.0",
+  "value": 0.000964399898162327,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRBertIDZero": {
+  "text": "0.0",
+  "value": 0.000964399898162327,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRBertOODFive": {
+  "text": "0.0",
+  "value": 0.0010302154215380277,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRBertOODOne": {
+  "text": "0.0",
+  "value": 0.0010302154215380277,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRBertOODTenth": {
+  "text": "0.0",
+  "value": 0.0010302154215380277,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRBertOODZero": {
+  "text": "0.0",
+  "value": 0.0010302154215380277,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRResnetIDFive": {
+  "text": "0.0",
+  "value": 0.0005238078485292341,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRResnetIDOne": {
+  "text": "0.0",
+  "value": 0.0005238078485292341,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRResnetIDTenth": {
+  "text": "0.0",
+  "value": 0.0005238078485292341,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRResnetIDZero": {
+  "text": "0.0",
+  "value": 0.0005238078485292341,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRResnetOODFive": {
+  "text": "0.0",
+  "value": 0.0006457023148387364,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRResnetOODOne": {
+  "text": "0.0",
+  "value": 0.0006457023148387364,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRResnetOODTenth": {
+  "text": "0.0",
+  "value": 0.0006457023148387364,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redTRFRResnetOODZero": {
+  "text": "0.0",
+  "value": 0.0006457023148387364,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "redattFRTRBertIDFive": {
+  "text": "19.1",
+  "value": 19.13832885641611,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattFRTRBertIDOne": {
+  "text": "19.1",
+  "value": 19.13832885641611,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattFRTRBertIDTenth": {
+  "text": "19.1",
+  "value": 19.13832885641611,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattFRTRBertIDZero": {
+  "text": "80.9",
+  "value": 80.85435809219213,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattFRTRBertOODFive": {
+  "text": "56.4",
+  "value": 56.39049485579128,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattFRTRBertOODOne": {
+  "text": "66.1",
+  "value": 66.14230050210543,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattFRTRBertOODTenth": {
+  "text": "66.1",
+  "value": 66.14230050210543,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattFRTRBertOODZero": {
+  "text": "66.1",
+  "value": 66.14230050210543,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattFRTRResnetIDFive": {
+  "text": "-86.3",
+  "value": -86.307057172723,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattFRTRResnetIDOne": {
+  "text": "17.3",
+  "value": 17.305519166667526,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattFRTRResnetIDTenth": {
+  "text": "17.3",
+  "value": 17.305519166667526,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattFRTRResnetIDZero": {
+  "text": "55.4",
+  "value": 55.43410360309425,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattFRTRResnetOODFive": {
+  "text": "-0.9",
+  "value": -0.8811967725796288,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattFRTRResnetOODOne": {
+  "text": "46.4",
+  "value": 46.42927035256489,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattFRTRResnetOODTenth": {
+  "text": "46.4",
+  "value": 46.42927035256489,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattFRTRResnetOODZero": {
+  "text": "46.4",
+  "value": 46.42927035256489,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEBertIDFive": {
+  "text": "-13.4",
+  "value": -13.409268171591826,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEBertIDOne": {
+  "text": "-13.4",
+  "value": -13.409268171591826,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEBertIDTenth": {
+  "text": "-13.4",
+  "value": -13.409268171591826,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEBertIDZero": {
+  "text": "-13.4",
+  "value": -13.409268171591826,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEBertOODFive": {
+  "text": "-9.8",
+  "value": -9.801924261906358,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEBertOODOne": {
+  "text": "-9.8",
+  "value": -9.801924261906358,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEBertOODTenth": {
+  "text": "-9.8",
+  "value": -9.801924261906358,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEBertOODZero": {
+  "text": "-9.8",
+  "value": -9.801924261906358,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEResnetIDFive": {
+  "text": "-43.9",
+  "value": -43.94257796943257,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEResnetIDOne": {
+  "text": "-22.2",
+  "value": -22.233566749720058,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEResnetIDTenth": {
+  "text": "-22.2",
+  "value": -22.233566749720058,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEResnetIDZero": {
+  "text": "32.6",
+  "value": 32.58388067099299,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEResnetOODFive": {
+  "text": "-24.3",
+  "value": -24.267990365063376,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEResnetOODOne": {
+  "text": "48.1",
+  "value": 48.14144328005807,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEResnetOODTenth": {
+  "text": "48.1",
+  "value": 48.14144328005807,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRDEResnetOODZero": {
+  "text": "48.1",
+  "value": 48.14144328005807,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRBertIDFive": {
+  "text": "0.0",
+  "value": 0.00038916615268114185,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRBertIDOne": {
+  "text": "0.0",
+  "value": 0.00038916615268114185,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRBertIDTenth": {
+  "text": "0.0",
+  "value": 0.00038916615268114185,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRBertIDZero": {
+  "text": "0.0",
+  "value": 0.00038916615268114185,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRBertOODFive": {
+  "text": "0.0",
+  "value": 0.000383866231856711,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRBertOODOne": {
+  "text": "0.0",
+  "value": 0.000383866231856711,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRBertOODTenth": {
+  "text": "0.0",
+  "value": 0.000383866231856711,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRBertOODZero": {
+  "text": "0.0",
+  "value": 0.000383866231856711,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRResnetIDFive": {
+  "text": "-74.5",
+  "value": -74.54043545502753,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRResnetIDOne": {
+  "text": "-62.3",
+  "value": -62.25669437739558,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRResnetIDTenth": {
+  "text": "-62.3",
+  "value": -62.25669437739558,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRResnetIDZero": {
+  "text": "11.3",
+  "value": 11.33976577792949,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRResnetOODFive": {
+  "text": "-54.4",
+  "value": -54.35930325252352,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRResnetOODOne": {
+  "text": "-14.7",
+  "value": -14.711484089513949,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRResnetOODTenth": {
+  "text": "-14.7",
+  "value": -14.711484089513949,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "redattTRFRResnetOODZero": {
+  "text": "-14.7",
+  "value": -14.711484089513949,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "replicas": {
+  "text": "2",
+  "value": 2,
+  "source": "configs/experiments.yaml"
+ },
+ "reqKBBert": {
+  "text": "64",
+  "value": 64000,
+  "source": "configs/experiments.yaml"
+ },
+ "reqMBResnet": {
+  "text": "3.52",
+  "value": 3520000,
+  "source": "configs/experiments.yaml"
+ },
+ "rhoMax": {
+  "text": "0.85",
+  "value": 0.85,
+  "source": "configs/experiments.yaml"
+ },
+ "rttCloud": {
+  "text": "40",
+  "value": 40.0,
+  "source": "configs/experiments.yaml"
+ },
+ "rttEdge": {
+  "text": "2",
+  "value": 2.0,
+  "source": "configs/experiments.yaml"
+ },
+ "sigmaDefault": {
+  "text": "0.05",
+  "value": 0.05,
+  "source": "configs/experiments.yaml"
+ },
+ "slaFRTRBertIDProp": {
+  "text": "0.92",
+  "value": 0.9246154120333767,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "slaFRTRBertOODProp": {
+  "text": "3.26",
+  "value": 3.255097243020462,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "slaFRTRResnetIDProp": {
+  "text": "1.62",
+  "value": 1.6205838181718983,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "slaFRTRResnetOODProp": {
+  "text": "1.94",
+  "value": 1.9430230144781062,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "slaMs": {
+  "text": "200",
+  "value": 200.0,
+  "source": "configs/experiments.yaml"
+ },
+ "slaTRDEBertIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "slaTRDEBertOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "slaTRDEResnetIDProp": {
+  "text": "0.01",
+  "value": 0.008472077247920824,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "slaTRDEResnetOODProp": {
+  "text": "0.01",
+  "value": 0.005988402308596458,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "slaTRFRBertIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "slaTRFRBertOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "slaTRFRResnetIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "slaTRFRResnetOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "slaTarget": {
+  "text": "5",
+  "value": 0.05,
+  "source": "configs/experiments.yaml"
+ },
+ "slaattFRTRBertIDProp": {
+  "text": "0.92",
+  "value": 0.9224965522618956,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "slaattFRTRBertOODProp": {
+  "text": "3.25",
+  "value": 3.2515598949318933,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "slaattFRTRResnetIDProp": {
+  "text": "1.40",
+  "value": 1.3997550255941151,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "slaattFRTRResnetOODProp": {
+  "text": "1.56",
+  "value": 1.5629096403824823,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "slaattTRDEBertIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "slaattTRDEBertOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "slaattTRDEResnetIDProp": {
+  "text": "0.77",
+  "value": 0.7684686032097887,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "slaattTRDEResnetOODProp": {
+  "text": "0.52",
+  "value": 0.5193624880663532,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "slaattTRFRBertIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "slaattTRFRBertOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "slaattTRFRResnetIDProp": {
+  "text": "0.23",
+  "value": 0.23001685738993752,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "slaattTRFRResnetOODProp": {
+  "text": "0.07",
+  "value": 0.07045377510986382,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "tAmbBase": {
+  "text": "25",
+  "value": 25.0,
+  "source": "configs/experiments.yaml"
+ },
+ "tCrit": {
+  "text": "80",
+  "value": 80.0,
+  "source": "configs/experiments.yaml"
+ },
+ "tSlowdown": {
+  "text": "95",
+  "value": 95,
+  "source": "configs/calibration.json"
+ },
+ "tambEffMaxID": {
+  "text": "36.1",
+  "value": 36.109229661014474,
+  "source": "runs/artifacts/cbf_check.json"
+ },
+ "tambEffMaxOOD": {
+  "text": "46.1",
+  "value": 46.109229661014474,
+  "source": "runs/artifacts/cbf_check.json"
+ },
+ "thermFRTRBertIDCarbonOnly": {
+  "text": "19.74",
+  "value": 19.735146604938272,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertIDCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertIDClover": {
+  "text": "0.01",
+  "value": 0.012152777777777778,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertIDFlopStatic": {
+  "text": "2.05",
+  "value": 2.046875,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertIDGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertIDLatencyGreedy": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertIDLocalOnly": {
+  "text": "21.18",
+  "value": 21.181134259259256,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertIDMPC": {
+  "text": "0.42",
+  "value": 0.4178240740740741,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertIDOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertIDOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertIDPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertIDPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertIDPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertIDPropNoCBF": {
+  "text": "0.00",
+  "value": 0.0009645061728395061,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertIDPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODCarbonOnly": {
+  "text": "63.21",
+  "value": 63.20929783950617,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODClover": {
+  "text": "25.96",
+  "value": 25.962577160493826,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODFlopStatic": {
+  "text": "88.82",
+  "value": 88.82330246913581,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODLatencyGreedy": {
+  "text": "7.67",
+  "value": 7.668788580246913,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODLocalOnly": {
+  "text": "91.49",
+  "value": 91.4861111111111,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODMPC": {
+  "text": "1.41",
+  "value": 1.4103009259259258,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODPPO": {
+  "text": "0.00",
+  "value": 0.00154320987654321,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODPropNoCBF": {
+  "text": "29.80",
+  "value": 29.797453703703702,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRBertOODPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDCarbonOnly": {
+  "text": "7.55",
+  "value": 7.5455246913580245,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDClover": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDFlopStatic": {
+  "text": "2.73",
+  "value": 2.7316743827160495,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDLatencyGreedy": {
+  "text": "0.03",
+  "value": 0.028742283950617287,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDLocalOnly": {
+  "text": "8.15",
+  "value": 8.148533950617285,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDMPC": {
+  "text": "0.17",
+  "value": 0.1734182098765432,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDPropNoCBF": {
+  "text": "3.43",
+  "value": 3.4338348765432105,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetIDPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODCarbonOnly": {
+  "text": "71.28",
+  "value": 71.2849151234568,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODClover": {
+  "text": "61.45",
+  "value": 61.44695216049383,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODFlopStatic": {
+  "text": "87.62",
+  "value": 87.62384259259261,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODGreenScale": {
+  "text": "0.16",
+  "value": 0.16280864197530867,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODLatencyGreedy": {
+  "text": "81.28",
+  "value": 81.27565586419753,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODLocalOnly": {
+  "text": "87.74",
+  "value": 87.73823302469135,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODMPC": {
+  "text": "1.25",
+  "value": 1.2451774691358026,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODPPO": {
+  "text": "1.12",
+  "value": 1.115162037037037,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODPropNoCBF": {
+  "text": "86.27",
+  "value": 86.265625,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermFRTRResnetOODPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermOODMaxCarbonOnly": {
+  "text": "67",
+  "value": 0.6724710648148149,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermOODMaxClover": {
+  "text": "44",
+  "value": 0.4370476466049382,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermOODMaxFlopStatic": {
+  "text": "88",
+  "value": 0.8822357253086421,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermOODMaxLatencyGreedy": {
+  "text": "44",
+  "value": 0.4447222222222223,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermOODMaxPropNoCBF": {
+  "text": "58",
+  "value": 0.5803153935185186,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDCarbonOnly": {
+  "text": "0.10",
+  "value": 0.10358796296296297,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDClover": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDFlopStatic": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDLatencyGreedy": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDLocalOnly": {
+  "text": "21.18",
+  "value": 21.181134259259256,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDMPC": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDPropNoCBF": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertIDPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODCarbonOnly": {
+  "text": "0.95",
+  "value": 0.9484953703703703,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODClover": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODFlopStatic": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODLatencyGreedy": {
+  "text": "7.67",
+  "value": 7.668788580246913,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODLocalOnly": {
+  "text": "91.49",
+  "value": 91.4861111111111,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODMPC": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODPropNoCBF": {
+  "text": "0.00",
+  "value": 0.0011574074074074076,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEBertOODPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDCarbonOnly": {
+  "text": "2.55",
+  "value": 2.546489197530865,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDClover": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDFlopStatic": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDLatencyGreedy": {
+  "text": "0.03",
+  "value": 0.028742283950617287,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDLocalOnly": {
+  "text": "8.15",
+  "value": 8.148533950617285,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDMPC": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDPropNoCBF": {
+  "text": "0.10",
+  "value": 0.10069444444444445,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetIDPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODCarbonOnly": {
+  "text": "24.43",
+  "value": 24.425925925925927,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODClover": {
+  "text": "0.43",
+  "value": 0.43287037037037046,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODFlopStatic": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODLatencyGreedy": {
+  "text": "81.28",
+  "value": 81.27565586419753,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODLocalOnly": {
+  "text": "87.74",
+  "value": 87.73823302469135,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODMPC": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODPropNoCBF": {
+  "text": "15.77",
+  "value": 15.76755401234568,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRDEResnetOODPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDCarbonOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDClover": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDFlopStatic": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDLatencyGreedy": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDLocalOnly": {
+  "text": "21.18",
+  "value": 21.181134259259256,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDMPC": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDPropNoCBF": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertIDPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODCarbonOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODClover": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODFlopStatic": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODLatencyGreedy": {
+  "text": "7.67",
+  "value": 7.668788580246913,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODLocalOnly": {
+  "text": "91.49",
+  "value": 91.4861111111111,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODMPC": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODPropNoCBF": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRBertOODPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDCarbonOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDClover": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDFlopStatic": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDLatencyGreedy": {
+  "text": "0.03",
+  "value": 0.028742283950617287,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDLocalOnly": {
+  "text": "8.15",
+  "value": 8.148533950617285,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDMPC": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDPropNoCBF": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetIDPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODCarbonOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODClover": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODFlopStatic": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODLatencyGreedy": {
+  "text": "81.28",
+  "value": 81.27565586419753,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODLocalOnly": {
+  "text": "87.74",
+  "value": 87.73823302469135,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODMPC": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODPropNoCBF": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermTRFRResnetOODPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "thermattFRTRBertIDCarbonOnly": {
+  "text": "19.74",
+  "value": 19.735146604938272,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertIDCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertIDClover": {
+  "text": "0.01",
+  "value": 0.010416666666666666,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertIDFlopStatic": {
+  "text": "2.05",
+  "value": 2.046875,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertIDGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertIDLatencyGreedy": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertIDLocalOnly": {
+  "text": "21.18",
+  "value": 21.181134259259256,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertIDMPC": {
+  "text": "0.42",
+  "value": 0.4178240740740741,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertIDOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertIDOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertIDPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertIDPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertIDPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertIDPropNoCBF": {
+  "text": "0.00",
+  "value": 0.0005787037037037037,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertIDPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODCarbonOnly": {
+  "text": "63.21",
+  "value": 63.20929783950617,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODClover": {
+  "text": "26.06",
+  "value": 26.061535493827158,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODFlopStatic": {
+  "text": "88.82",
+  "value": 88.82330246913581,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODLatencyGreedy": {
+  "text": "7.67",
+  "value": 7.668788580246913,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODLocalOnly": {
+  "text": "91.49",
+  "value": 91.4861111111111,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODMPC": {
+  "text": "1.41",
+  "value": 1.4106867283950617,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODPPO": {
+  "text": "0.00",
+  "value": 0.00154320987654321,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODPropNoCBF": {
+  "text": "29.80",
+  "value": 29.801311728395063,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRBertOODPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDCarbonOnly": {
+  "text": "7.55",
+  "value": 7.5455246913580245,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDClover": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDFlopStatic": {
+  "text": "2.73",
+  "value": 2.7316743827160495,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDGreenScale": {
+  "text": "7.55",
+  "value": 7.5455246913580245,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDLatencyGreedy": {
+  "text": "0.03",
+  "value": 0.028742283950617287,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDLocalOnly": {
+  "text": "8.15",
+  "value": 8.148533950617285,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDMPC": {
+  "text": "0.15",
+  "value": 0.15046296296296297,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDPropNoCBF": {
+  "text": "3.49",
+  "value": 3.4868827160493825,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetIDPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODCarbonOnly": {
+  "text": "71.28",
+  "value": 71.2849151234568,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODClover": {
+  "text": "60.13",
+  "value": 60.12962962962962,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODFlopStatic": {
+  "text": "87.62",
+  "value": 87.62384259259261,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODGreenScale": {
+  "text": "71.28",
+  "value": 71.2849151234568,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODLatencyGreedy": {
+  "text": "81.28",
+  "value": 81.27565586419753,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODLocalOnly": {
+  "text": "87.74",
+  "value": 87.73823302469135,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODMPC": {
+  "text": "1.25",
+  "value": 1.248070987654321,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODPPO": {
+  "text": "1.12",
+  "value": 1.115162037037037,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODPropNoCBF": {
+  "text": "86.27",
+  "value": 86.27025462962962,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattFRTRResnetOODPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDCarbonOnly": {
+  "text": "0.78",
+  "value": 0.7798996913580247,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDClover": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDFlopStatic": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDLatencyGreedy": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDLocalOnly": {
+  "text": "21.18",
+  "value": 21.181134259259256,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDMPC": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDPropNoCBF": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertIDPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODCarbonOnly": {
+  "text": "2.35",
+  "value": 2.3464506172839505,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODClover": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODFlopStatic": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODLatencyGreedy": {
+  "text": "7.67",
+  "value": 7.668788580246913,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODLocalOnly": {
+  "text": "91.49",
+  "value": 91.4861111111111,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODMPC": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODPropNoCBF": {
+  "text": "0.02",
+  "value": 0.01967592592592593,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEBertOODPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDCarbonOnly": {
+  "text": "7.55",
+  "value": 7.5455246913580245,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDClover": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDFlopStatic": {
+  "text": "2.73",
+  "value": 2.7316743827160495,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDGreenScale": {
+  "text": "7.55",
+  "value": 7.5455246913580245,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDLatencyGreedy": {
+  "text": "0.03",
+  "value": 0.028742283950617287,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDLocalOnly": {
+  "text": "8.15",
+  "value": 8.148533950617285,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDMPC": {
+  "text": "1.33",
+  "value": 1.3323688271604939,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDPropNoCBF": {
+  "text": "3.47",
+  "value": 3.4737654320987654,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetIDPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODCarbonOnly": {
+  "text": "71.28",
+  "value": 71.2849151234568,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODClover": {
+  "text": "1.76",
+  "value": 1.7565586419753088,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODFlopStatic": {
+  "text": "87.62",
+  "value": 87.62384259259261,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODGreenScale": {
+  "text": "71.28",
+  "value": 71.2849151234568,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODLatencyGreedy": {
+  "text": "81.28",
+  "value": 81.27565586419753,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODLocalOnly": {
+  "text": "87.74",
+  "value": 87.73823302469135,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODMPC": {
+  "text": "1.20",
+  "value": 1.1990740740740742,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODPropNoCBF": {
+  "text": "84.70",
+  "value": 84.69791666666666,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRDEResnetOODPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDCarbonOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDClover": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDFlopStatic": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDLatencyGreedy": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDLocalOnly": {
+  "text": "21.18",
+  "value": 21.181134259259256,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDMPC": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDPropNoCBF": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertIDPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODCarbonOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODClover": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODFlopStatic": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODGreenScale": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODLatencyGreedy": {
+  "text": "7.67",
+  "value": 7.668788580246913,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODLocalOnly": {
+  "text": "91.49",
+  "value": 91.4861111111111,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODMPC": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODPropNoCBF": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRBertOODPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDCarbonOnly": {
+  "text": "7.55",
+  "value": 7.5455246913580245,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDClover": {
+  "text": "0.16",
+  "value": 0.16473765432098764,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDFlopStatic": {
+  "text": "2.73",
+  "value": 2.7316743827160495,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDGreenScale": {
+  "text": "7.55",
+  "value": 7.5455246913580245,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDLatencyGreedy": {
+  "text": "0.03",
+  "value": 0.028742283950617287,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDLocalOnly": {
+  "text": "8.15",
+  "value": 8.148533950617285,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDMPC": {
+  "text": "0.12",
+  "value": 0.11998456790123456,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDPropNoCBF": {
+  "text": "2.98",
+  "value": 2.9787808641975313,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetIDPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODCarbonOnly": {
+  "text": "71.28",
+  "value": 71.2849151234568,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODCloudOnly": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODClover": {
+  "text": "78.09",
+  "value": 78.08912037037037,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODFlopStatic": {
+  "text": "87.62",
+  "value": 87.62384259259261,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODGreenScale": {
+  "text": "71.28",
+  "value": 71.2849151234568,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODLatencyGreedy": {
+  "text": "81.28",
+  "value": 81.27565586419753,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODLocalOnly": {
+  "text": "87.74",
+  "value": 87.73823302469135,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODMPC": {
+  "text": "1.24",
+  "value": 1.2418981481481481,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODOracle": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODOracleRob": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODPPO": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODPlainMLP": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODProp": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODPropDE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODPropNoCBF": {
+  "text": "84.65",
+  "value": 84.65374228395062,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "thermattTRFRResnetOODPropNoEE": {
+  "text": "0.00",
+  "value": 0.0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "tuneBudget": {
+  "text": "12",
+  "value": 12,
+  "source": "configs/experiments.yaml"
+ },
+ "winsFRTRBertID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "winsFRTRBertOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "winsFRTRResnetID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "winsFRTRResnetOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "winsTRDEBertID": {
+  "text": "0",
+  "value": 0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "winsTRDEBertOOD": {
+  "text": "0",
+  "value": 0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "winsTRDEResnetID": {
+  "text": "0",
+  "value": 0,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "winsTRDEResnetOOD": {
+  "text": "1",
+  "value": 1,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "winsTRFRBertID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "winsTRFRBertOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "winsTRFRResnetID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "winsTRFRResnetOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs/full/results (hold-out days 5-7)"
+ },
+ "winsattFRTRBertID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "winsattFRTRBertOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "winsattFRTRResnetID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "winsattFRTRResnetOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "winsattTRDEBertID": {
+  "text": "0",
+  "value": 0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "winsattTRDEBertOOD": {
+  "text": "0",
+  "value": 0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "winsattTRDEResnetID": {
+  "text": "0",
+  "value": 0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "winsattTRDEResnetOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "winsattTRFRBertID": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "winsattTRFRBertOOD": {
+  "text": "10",
+  "value": 10,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "winsattTRFRResnetID": {
+  "text": "0",
+  "value": 0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ },
+ "winsattTRFRResnetOOD": {
+  "text": "0",
+  "value": 0,
+  "source": "runs_sens_netattr/full/results (hold-out days 5-7, 0.003 kWh/GB)"
+ }
+}

@@ -1,0 +1,16 @@
+{
+  "n_total": 560000,
+  "n_edge": 388357,
+  "n_throttled": 0,
+  "throttled": {
+    "n": 0,
+    "spearman": NaN,
+    "energy_deviation": NaN
+  },
+  "all_edge": {
+    "n": 388357,
+    "n_exits": 2,
+    "spearman": 0.4427570630956348,
+    "energy_deviation": 0.07257869353186563
+  }
+}

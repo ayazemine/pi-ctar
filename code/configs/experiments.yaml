@@ -1,0 +1,163 @@
+# =====================================================================================
+# PI-CTAR experiment configuration. All paths are relative to the project root.
+# Literature-dependent defaults were checked by web search on 2026-11-23 (sources in the comments
+# and in README "Literatur degerleri"). Items still marked CHECK need a final look before submission.
+# =====================================================================================
+
+paths:
+  calibration: configs/calibration.json
+  accuracy_profiles: configs/accuracy_profiles.json
+  carbon:                       # region key -> standardized CSV (see data/prepare_data.py)
+    FR: data/carbon_fr.csv
+    TR: data/carbon_tr.csv      # Turkey; edge site Bitlis (single national grid, no provincial CI exists)
+    DE: data/carbon_de.csv      # Germany (Frankfurt cloud region), IEA RTE 2024 hourly direct CO2, mean 277 g/kWh
+  workload_trace: data/workload_trace.csv
+  runs: runs
+  artifacts: runs/artifacts     # shared by pilot/full: surrogates, tuned params, PPO models
+
+# ------------------------------------------------------------------ simulation core
+sim:
+  dt_s: 10.0                    # inner-loop thermal/CBF step (multiple of the telemetry period). Real RTX 3090
+                                # telemetry (junction-offset RC, step-aligned windows): delta = 5.2 K vs one step of
+                                # idle cooling at T_crit delta_max = 11.6 K (ID) / 8.5 K (OOD); at 5 s 6.5 vs 5.3 / 3.8 K
+                                # (V2a violated), at 1 s infeasible. calibrate_gpu.py computes delta over this step.
+  outer_period_s: 900           # slow outer loop (15 min)
+  ctrl_power_w: 5.0             # one active x86 core (router is single-threaded): Green Algorithms TDP/core model,
+                                # Lannelongue et al. 2021, Adv. Sci. 8:2100707, doi:10.1002/advs.202100707
+                                # (range 2-11 W; ARM/Jetson ~1 W, CHECK with tegrastats). E_ctrl = P_ctrl * wall-time
+  ctrl_energy_mode: measured    # measured (perf_counter_ns) | fixed (bit-reproducible runs)
+  ctrl_fixed_us: 20.0
+  process_noise_c: 0.05         # std of additive plant temperature noise per step [degC]
+  plant_mismatch: 0.05          # plant (R_th, C_th, alpha) perturbed by U(-x, x) w.r.t. calibrated model, per seed
+  timeseries_resolution_s: 60
+  timeseries_seeds: [42, 100]   # seeds whose time series + per-request samples are stored (figures, B2 gate)
+  reservoir_size: 20000
+  allow_synthetic_data: false   # synthetic data (prepare_data.py synthetic) only for smoke tests
+
+# ------------------------------------------------------------------ infrastructure
+edge:
+  nodes: auto                   # 'auto' = one node per calibrated device type, or explicit list of device keys
+  replicas_per_device: 2         # one calibrated GPU type (RTX 3090) -> two identical edge nodes, as in the plan
+  rtt_ms: 2.0
+  thermal_envelope:
+    t_crit_c: 80.0              # policy limit: the RTX 3090 fan controller holds
+                                # 77-82 degC at full load, so the hardware-derived 87 degC (slowdown 95 - 8) never binds
+    t_throttle_c: null          # overrides hardware slowdown temperature used by the throttling rule
+  default_throttle: {f_min: 0.6, k_throttle: 0.15}   # used when throttling was not observed during calibration
+
+cloud:
+  pue: 1.15                     # hyperscale 2024: AWS 1.15, Microsoft 1.16 (FY24), Google fleet 1.09;
+                                # sensitivity bound 1.56 = Uptime Institute Global Data Center Survey 2024 average
+  rtt_ms: 40.0
+  bandwidth_mbps: 1000.0        # 3.52 MB batch -> 28 ms (100 Mbps gave 281 ms + 40 ms RTT > 200 ms SLA); SPINN: 250-500 Mbps
+  derive_from_fastest_edge:     # used only if accuracy_profiles.json has no 'cloud' entry
+    speedup: 2.0
+    energy_factor: 0.6
+
+network:
+  energy_kwh_per_gb: 0.0001     # MAIN: marginal/consequential intensity -- a routing decision
+                                # changes traffic, and access/core network power is almost load-independent: ~1e-4
+                                # kWh/GB, Mytton, Lunden & Malmodin 2024, J. Ind. Ecol. 28(4):966-980, doi:10.1111/jiec.13512.
+                                # SENSITIVITY (configs/sens_network_attributional.yaml): attributional 0.003 kWh/GB =
+                                # Aslan et al. 2018, J. Ind. Ecol. 22(4):785-798, doi:10.1111/jiec.12630 (0.06 kWh/GB in
+                                # 2015, halving every 2 yr). With it a 3.52 MB ResNet batch costs ~38 J of network energy
+                                # vs ~7 J of GPU inference, so offloading never saves carbon (pilot 2026-11-24).
+  ci: mean                      # CI_net = mean(CI_edge, CI_cloud) | edge | cloud
+
+workloads:
+  resnet: {profile: resnet50_imagenet, request_bytes: 3520000}   # one request = batch of 32 JPEGs (~110 kB each)
+  bert:   {profile: bert_base_sst2,   request_bytes: 64000}      # one request = batch of 32 sentences
+
+qos:
+  sla_ms: 200.0
+  sla_violation_target: 0.05
+  a_min_drop: 0.02              # A_min = Acc(full model) - a_min_drop
+
+scenarios:
+  edgeTR_cloudFR: {edge_region: TR, cloud_region: FR}   # Bitlis edge on the fossil/hydro TR grid, clean cloud
+  edgeFR_cloudTR: {edge_region: FR, cloud_region: TR}   # clean edge grid -> edge pressure -> thermal bound
+  edgeTR_cloudDE: {edge_region: TR, cloud_region: DE}   # comparable grids (DE < TR in ~90 % of hours, ratio varies
+                                                        # 0.15-1.5): the carbon ORDER flips, so the carbon signal and its
+                                                        # error matter (noise test; FR/TR differ ~30x and never flip)
+
+ambient: {base_c: 25.0, diurnal_amp_c: 1.0, peak_hour_utc: 14, ood_offset_c: 10.0}
+                                # air-conditioned server room: base = calibration --t-amb (25 degC;
+                                # setpoint not measured), small diurnal swing; OOD +10 K = cooling (A/C) failure
+
+carbon_noise:
+  default_sigma: 0.05
+  levels: [0.05, 0.15, 0.25]
+  ar_rho: 0.8                   # hourly AR(1) correlation of the real-time estimation error
+  apply_to_realtime: true       # noise also on the real-time CI signal (not only the forecast)
+
+splits:                         # day indices from the first full UTC day of each data file
+  pilot_days: [0]               # pilot (go/no-go gates)
+  test_days: [1, 2, 3]
+  tune_days: [4]                # fair tuning of every tunable method (post-pilot: tuning on
+                                # the pilot day would fit the gates; all sets are pairwise disjoint)
+  holdout_days: [5, 6, 7]       # CONFIRMATORY evaluation (2026-11-25): never used before; every definition (safety
+                                # threshold, metrics, method, parameters) is frozen in PREREGISTRATION.md before it runs.
+                                # Days 1-3 ("test") became development data once post-pilot changes were made.
+
+workload_scaling:
+  target_peak_edge_util: 1.2    # trace scaled so that the peak rate needs 120 % of total edge capacity
+  peak_quantile: 0.99
+
+# ------------------------------------------------------------------ proposed controller
+controller:
+  defaults: {V: 10.0, w_lat: 0.2, tau: 0.5, gamma: null}   # gamma null -> geometric mean of CBF-feasible interval
+  sla_queue_eps: 0.04           # Lyapunov SLA virtual queue service rate (target < 5 %)
+  outer_de:
+    bounds:
+      V: [0.1, 100.0, log]
+      w_lat: [0.0, 2.0, lin]
+      tau: [0.0, 1.0, lin]      # gamma bounds come from the CBF assumption check (V2)
+    popsize: 4
+    maxiter: 4
+    horizon_s: 900
+    target_requests_per_step: 8.0   # shadow simulation request aggregation (speed); 2 was too coarse (pilot 2026-11-24)
+    penalty: 50.0
+    cumulative_constraints: true    # score accuracy / SLA on realised + shadow totals (long-term constraints)
+    accept_rel_gain: 0.02           # replace the incumbent only for > 2 % shadow-objective gain
+
+mlp_model:
+  hidden: 64
+  layers: 2
+  epochs: 400
+  lr: 0.001
+  batch_size: 512
+  val_frac: 0.3
+  u_grid: 11
+  t_grid: 5
+
+# ------------------------------------------------------------------ baselines
+mpc: {period_s: 60, horizon_steps: 10, step_s: 60, w_thermal: 10.0, w_lat: 1.0, rho_max: 0.85}
+ppo: {decision_period_s: 10, timesteps_per_config: 200000, device: cpu, n_steps: 2048, batch_size: 256}
+clover: {period_s: 900, sa_iters: 300, rho_max: 0.85}
+greenscale:
+  embodied_gco2_per_busy_s: {edge: 0.024, cloud: 0.006}
+oracle: {slot_s: 60, rho_max: 0.85, integer: false, time_limit_s: 900}
+
+# ------------------------------------------------------------------ fair tuning (tuning day 4 only)
+tuning:
+  budget: 12                    # identical number of evaluated configurations for every tunable method
+  seed: 0
+  hours: 24
+  penalty: 50.0
+  methods: [PICTAR, PlainMLP, MPC, Clover, GreenScale, PPO]
+
+# ------------------------------------------------------------------ evaluation matrix
+full:
+  seeds: [100, 101, 102, 103, 104, 105, 106, 107, 108, 109]
+  regimes: [ID, OOD]
+  scenarios: [edgeTR_cloudFR, edgeFR_cloudTR, edgeTR_cloudDE]
+  workloads: [resnet, bert]
+  baselines: [LocalOnly, CloudOnly, FlopStatic, LatencyGreedy, CarbonOnly, PlainMLP, MPC, PPO, Oracle, OracleRobust,
+              Clover, GreenScale]       # OracleRobust: Oracle with the controller's margin, T_crit - delta
+  split: holdout                   # evaluation days of the full run (see splits.holdout_days)
+  ablations: [noCBF, DE, noEE]     # DE = with the outer DE loop
+  noise_test:
+    scenarios: [edgeTR_cloudDE, edgeFR_cloudTR]   # DE/TR: order flips (informative); FR/TR: control (never flips)
+    methods: [PICTAR, CarbonOnly, FlopStatic, MPC, Clover]
+    regimes: [ID]
+    workloads: [resnet]

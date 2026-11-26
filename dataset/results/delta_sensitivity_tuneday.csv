@@ -1,0 +1,49 @@
+variant,method,scenario,workload,regime,seed,mgco2_per_req,edge_share,thermal_violation_rate,sla_violation_rate,max_temp_c
+delta=5.25 (calibrated),PICTAR,edgeFR_cloudTR,resnet,ID,42,100.4,0.915,0.0000,0.029,74.7
+delta=4,PICTAR,edgeFR_cloudTR,resnet,ID,42,86.7,0.936,0.0000,0.029,76.0
+delta=2.5,PICTAR,edgeFR_cloudTR,resnet,ID,42,74.1,0.956,0.0000,0.028,77.5
+delta=1,PICTAR,edgeFR_cloudTR,resnet,ID,42,68.7,0.965,0.0000,0.028,79.0
+delta=5.25 (calibrated),PICTAR,edgeFR_cloudTR,resnet,ID,43,113.3,0.895,0.0000,0.029,75.4
+delta=4,PICTAR,edgeFR_cloudTR,resnet,ID,43,98.4,0.918,0.0000,0.028,76.7
+delta=2.5,PICTAR,edgeFR_cloudTR,resnet,ID,43,83.0,0.942,0.0000,0.028,78.2
+delta=1,PICTAR,edgeFR_cloudTR,resnet,ID,43,72.1,0.959,0.0000,0.028,79.7
+delta=5.25 (calibrated),PICTAR,edgeFR_cloudTR,resnet,OOD,42,261.9,0.673,0.0000,0.030,74.8
+delta=4,PICTAR,edgeFR_cloudTR,resnet,OOD,42,238.8,0.707,0.0000,0.031,76.0
+delta=2.5,PICTAR,edgeFR_cloudTR,resnet,OOD,42,211.3,0.747,0.0000,0.032,77.5
+delta=1,PICTAR,edgeFR_cloudTR,resnet,OOD,42,184.1,0.787,0.0000,0.033,79.1
+delta=5.25 (calibrated),PICTAR,edgeFR_cloudTR,resnet,OOD,43,276.5,0.652,0.0000,0.028,75.2
+delta=4,PICTAR,edgeFR_cloudTR,resnet,OOD,43,254.1,0.685,0.0000,0.028,76.5
+delta=2.5,PICTAR,edgeFR_cloudTR,resnet,OOD,43,227.2,0.724,0.0000,0.029,78.1
+delta=1,PICTAR,edgeFR_cloudTR,resnet,OOD,43,200.5,0.763,0.0000,0.030,79.6
+delta=5.25 (calibrated),PICTAR,edgeFR_cloudTR,bert,ID,42,93.7,0.994,0.0000,0.021,74.4
+delta=4,PICTAR,edgeFR_cloudTR,bert,ID,42,91.4,0.996,0.0000,0.020,75.7
+delta=2.5,PICTAR,edgeFR_cloudTR,bert,ID,42,90.7,0.997,0.0000,0.020,77.3
+delta=1,PICTAR,edgeFR_cloudTR,bert,ID,42,90.7,0.997,0.0000,0.020,78.3
+delta=5.25 (calibrated),PICTAR,edgeFR_cloudTR,bert,ID,43,97.5,0.990,0.0000,0.021,75.0
+delta=4,PICTAR,edgeFR_cloudTR,bert,ID,43,93.1,0.995,0.0000,0.020,76.4
+delta=2.5,PICTAR,edgeFR_cloudTR,bert,ID,43,91.5,0.996,0.0000,0.020,78.0
+delta=1,PICTAR,edgeFR_cloudTR,bert,ID,43,91.1,0.997,0.0000,0.020,79.5
+delta=5.25 (calibrated),PICTAR,edgeFR_cloudTR,bert,OOD,42,271.4,0.817,0.0000,0.038,74.5
+delta=4,PICTAR,edgeFR_cloudTR,bert,OOD,42,230.8,0.856,0.0000,0.037,75.8
+delta=2.5,PICTAR,edgeFR_cloudTR,bert,OOD,42,188.9,0.898,0.0000,0.034,77.4
+delta=1,PICTAR,edgeFR_cloudTR,bert,OOD,42,153.6,0.933,0.0000,0.031,79.0
+delta=5.25 (calibrated),PICTAR,edgeFR_cloudTR,bert,OOD,43,297.6,0.792,0.0000,0.032,75.0
+delta=4,PICTAR,edgeFR_cloudTR,bert,OOD,43,255.2,0.833,0.0000,0.032,76.3
+delta=2.5,PICTAR,edgeFR_cloudTR,bert,OOD,43,210.7,0.877,0.0000,0.030,77.9
+delta=1,PICTAR,edgeFR_cloudTR,bert,OOD,43,172.7,0.914,0.0000,0.028,79.6
+Oracle,Oracle,edgeFR_cloudTR,bert,ID,42,86.73107336953937,0.9999999999999997,0,,73.67699127407045
+Oracle,Oracle,edgeFR_cloudTR,bert,ID,43,87.16315493060186,0.9999999999999997,0,,76.24492145108447
+Oracle,Oracle,edgeFR_cloudTR,bert,OOD,42,97.40421427098904,0.9849357775784732,0,,80.00000000000003
+Oracle,Oracle,edgeFR_cloudTR,bert,OOD,43,124.74800446534532,0.9595529953635131,0,,80.00000000000003
+Oracle,Oracle,edgeFR_cloudTR,resnet,ID,42,120.59580755780063,0.8861910439003428,0,,73.34656658112102
+Oracle,Oracle,edgeFR_cloudTR,resnet,ID,43,120.8011156737084,0.8861910439003429,0,,75.88358242144787
+Oracle,Oracle,edgeFR_cloudTR,resnet,OOD,42,150.62350260565577,0.8408993525696269,0,,80.00000000000001
+Oracle,Oracle,edgeFR_cloudTR,resnet,OOD,43,177.39717553299536,0.8015521158419562,0,,80.00000000000003
+Oracle (T_crit-delta),OracleRobust,edgeFR_cloudTR,bert,ID,42,86.73107336953937,0.9999999999999997,0,,73.67699127407045
+Oracle (T_crit-delta),OracleRobust,edgeFR_cloudTR,bert,ID,43,87.22472394414605,1.0,0,,74.7474462873183
+Oracle (T_crit-delta),OracleRobust,edgeFR_cloudTR,bert,OOD,42,243.3753187199499,0.8603172956066196,0,,74.7474462873183
+Oracle (T_crit-delta),OracleRobust,edgeFR_cloudTR,bert,OOD,43,288.19481568998765,0.8215046116576861,0,,74.74744628731831
+Oracle (T_crit-delta),OracleRobust,edgeFR_cloudTR,resnet,ID,42,120.59580755780063,0.8861910439003428,0,,73.34656658112102
+Oracle (T_crit-delta),OracleRobust,edgeFR_cloudTR,resnet,ID,43,121.0068643152772,0.8858692980891912,0,,74.7474462873183
+Oracle (T_crit-delta),OracleRobust,edgeFR_cloudTR,resnet,OOD,42,245.62210467923188,0.701171367318481,0,,74.7474462873183
+Oracle (T_crit-delta),OracleRobust,edgeFR_cloudTR,resnet,OOD,43,269.0506776651339,0.6672092494658576,0,,74.74744628731831

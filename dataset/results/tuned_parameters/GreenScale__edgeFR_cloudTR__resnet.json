@@ -1,0 +1,161 @@
+{
+  "method": "GreenScale",
+  "scenario": "edgeFR_cloudTR",
+  "workload": "resnet",
+  "budget": 12,
+  "best_index": 7,
+  "best_params": {
+    "embodied_scale": 1.6358590979044132
+  },
+  "best_score": 0.9629902229668635,
+  "all": {
+    "0": {
+      "params": {},
+      "score": 15.763354720044225,
+      "summary": {
+        "gco2_per_req": 6.446490699476919e-05,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.31342592592592594
+      }
+    },
+    "1": {
+      "params": {
+        "embodied_scale": 2.9994264725614297
+      },
+      "score": 1.0453008866450137,
+      "summary": {
+        "gco2_per_req": 0.0007319832525444281,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "2": {
+      "params": {
+        "embodied_scale": 0.957954741448787
+      },
+      "score": 15.76335472156566,
+      "summary": {
+        "gco2_per_req": 6.446490806017077e-05,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.31342592592592594
+      }
+    },
+    "3": {
+      "params": {
+        "embodied_scale": 0.02278912255751775
+      },
+      "score": 15.763354720849764,
+      "summary": {
+        "gco2_per_req": 6.446490755885631e-05,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.31342592592592594
+      }
+    },
+    "4": {
+      "params": {
+        "embodied_scale": 1.7475453011042485
+      },
+      "score": 1.0453008893389952,
+      "summary": {
+        "gco2_per_req": 0.0007319832544309177,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "5": {
+      "params": {
+        "embodied_scale": 2.4679601261422572
+      },
+      "score": 1.0453008868760796,
+      "summary": {
+        "gco2_per_req": 0.0007319832527062345,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "6": {
+      "params": {
+        "embodied_scale": 0.5586635708359164
+      },
+      "score": 15.76335472092661,
+      "summary": {
+        "gco2_per_req": 6.446490761267017e-05,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.31342592592592594
+      }
+    },
+    "7": {
+      "params": {
+        "embodied_scale": 1.6358590979044132
+      },
+      "score": 0.9629902229668635,
+      "summary": {
+        "gco2_per_req": 0.0006743443199767913,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "8": {
+      "params": {
+        "embodied_scale": 2.5854268680581094
+      },
+      "score": 1.0453008869643339,
+      "summary": {
+        "gco2_per_req": 0.0007319832527680355,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "9": {
+      "params": {
+        "embodied_scale": 1.671325631273211
+      },
+      "score": 1.0453008851585013,
+      "summary": {
+        "gco2_per_req": 0.0007319832515034816,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "10": {
+      "params": {
+        "embodied_scale": 0.877668320790909
+      },
+      "score": 15.7633547169291,
+      "summary": {
+        "gco2_per_req": 6.44649048133704e-05,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.31342592592592594
+      }
+    },
+    "11": {
+      "params": {
+        "embodied_scale": 2.3890032510714665
+      },
+      "score": 1.045300883576743,
+      "summary": {
+        "gco2_per_req": 0.0007319832503958384,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    }
+  },
+  "protocol": "random search, tune split only, ID regime, tuning seed",
+  "split": "tune",
+  "days": [
+    4
+  ],
+  "hours": 24
+}

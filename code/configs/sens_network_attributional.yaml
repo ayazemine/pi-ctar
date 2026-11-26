@@ -1,0 +1,11 @@
+# Sensitivity analysis: attributional network energy intensity instead of the marginal main value.
+#   python orchestrator.py --mode full --plans WINNER --gpus 3 --config configs/sens_network_attributional.yaml
+# Reuses the main run's artifacts (surrogates, tuned parameters); results go to a separate runs directory.
+extends: experiments.yaml
+
+paths:
+  runs: runs_sens_netattr
+  artifacts: runs/artifacts
+
+network:
+  energy_kwh_per_gb: 0.003      # Aslan et al. 2018 trend (see experiments.yaml)

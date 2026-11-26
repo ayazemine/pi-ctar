@@ -1,0 +1,146 @@
+{
+  "evaluated": {
+    "0": {
+      "params": {},
+      "score": 23.979943850212745,
+      "summary": {
+        "gco2_per_req": 0.00021168743658811352,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.4763310185185185
+      }
+    },
+    "1": {
+      "params": {
+        "embodied_scale": 1.1838285154525594
+      },
+      "score": 21.958707469406743,
+      "summary": {
+        "gco2_per_req": 0.00031088238251808026,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.434375
+      }
+    },
+    "2": {
+      "params": {
+        "embodied_scale": 0.41785417443512485
+      },
+      "score": 23.979943849531,
+      "summary": {
+        "gco2_per_req": 0.00021168743570486176,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.4763310185185185
+      }
+    },
+    "3": {
+      "params": {
+        "embodied_scale": 0.2530844109285534
+      },
+      "score": 23.979943849876957,
+      "summary": {
+        "gco2_per_req": 0.0002116874361530751,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.4763310185185185
+      }
+    },
+    "4": {
+      "params": {
+        "embodied_scale": 1.139390689304709
+      },
+      "score": 22.961288816619888,
+      "summary": {
+        "gco2_per_req": 0.00026024450380052015,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.4552083333333333
+      }
+    },
+    "5": {
+      "params": {
+        "embodied_scale": 1.2065656070268518
+      },
+      "score": 19.937152934853206,
+      "summary": {
+        "gco2_per_req": 0.00041341390112418906,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.3923611111111111
+      }
+    },
+    "6": {
+      "params": {
+        "embodied_scale": 2.2091800524480867
+      },
+      "score": 1.1576383590752763,
+      "summary": {
+        "gco2_per_req": 0.001499804828136479,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "7": {
+      "params": {
+        "embodied_scale": 2.5020177952969416
+      },
+      "score": 1.1576383592978152,
+      "summary": {
+        "gco2_per_req": 0.0014998048284247942,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "8": {
+      "params": {
+        "embodied_scale": 2.3666462050417136
+      },
+      "score": 1.157638358522107,
+      "summary": {
+        "gco2_per_req": 0.0014998048274198078,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "9": {
+      "params": {
+        "embodied_scale": 2.3661676806360683
+      },
+      "score": 1.1576383599397169,
+      "summary": {
+        "gco2_per_req": 0.0014998048292564248,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "10": {
+      "params": {
+        "embodied_scale": 1.3093390209146172
+      },
+      "score": 8.081244764537512,
+      "summary": {
+        "gco2_per_req": 0.0010491972947910657,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.14542824074074073
+      }
+    },
+    "11": {
+      "params": {
+        "embodied_scale": 1.5731431966788416
+      },
+      "score": 1.1576383599277036,
+      "summary": {
+        "gco2_per_req": 0.0014998048292408606,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.9243119265903817,
+        "thermal_violation_rate": 0.0
+      }
+    }
+  }
+}

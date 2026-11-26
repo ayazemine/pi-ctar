@@ -1,0 +1,161 @@
+{
+  "method": "GreenScale",
+  "scenario": "edgeTR_cloudDE",
+  "workload": "resnet",
+  "budget": 12,
+  "best_index": 10,
+  "best_params": {
+    "embodied_scale": 2.9906403963651993
+  },
+  "best_score": 0.5493277031368008,
+  "all": {
+    "0": {
+      "params": {},
+      "score": 0.5493281911903092,
+      "summary": {
+        "gco2_per_req": 0.0003846730077809487,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "1": {
+      "params": {
+        "embodied_scale": 2.7920074658881893
+      },
+      "score": 0.5493280924303948,
+      "summary": {
+        "gco2_per_req": 0.00038467293862325043,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "2": {
+      "params": {
+        "embodied_scale": 0.893614541995419
+      },
+      "score": 0.5493281965041527,
+      "summary": {
+        "gco2_per_req": 0.00038467301150202506,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "3": {
+      "params": {
+        "embodied_scale": 1.0302965631365275
+      },
+      "score": 0.5493281798092673,
+      "summary": {
+        "gco2_per_req": 0.000384672999811251,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "4": {
+      "params": {
+        "embodied_scale": 2.8302575210102368
+      },
+      "score": 0.5493281514732974,
+      "summary": {
+        "gco2_per_req": 0.0003846729799686816,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "5": {
+      "params": {
+        "embodied_scale": 1.9695374027406363
+      },
+      "score": 0.5493280245479978,
+      "summary": {
+        "gco2_per_req": 0.00038467289108786763,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "6": {
+      "params": {
+        "embodied_scale": 2.8018390276141405
+      },
+      "score": 0.5493280869207925,
+      "summary": {
+        "gco2_per_req": 0.0003846729347650918,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "7": {
+      "params": {
+        "embodied_scale": 1.3756387169365518
+      },
+      "score": 0.5493280348038205,
+      "summary": {
+        "gco2_per_req": 0.00038467289826961843,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "8": {
+      "params": {
+        "embodied_scale": 0.6997506279275402
+      },
+      "score": 0.5493278390027245,
+      "summary": {
+        "gco2_per_req": 0.0003846727611577831,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "9": {
+      "params": {
+        "embodied_scale": 1.4144272739675707
+      },
+      "score": 0.549327997127837,
+      "summary": {
+        "gco2_per_req": 0.0003846728718866034,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "10": {
+      "params": {
+        "embodied_scale": 2.9906403963651993
+      },
+      "score": 0.5493277031368008,
+      "summary": {
+        "gco2_per_req": 0.0003846726660162003,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "11": {
+      "params": {
+        "embodied_scale": 2.244236827784319
+      },
+      "score": 0.5493278419545615,
+      "summary": {
+        "gco2_per_req": 0.0003846727632248388,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    }
+  },
+  "protocol": "random search, tune split only, ID regime, tuning seed",
+  "split": "tune",
+  "days": [
+    4
+  ],
+  "hours": 24
+}

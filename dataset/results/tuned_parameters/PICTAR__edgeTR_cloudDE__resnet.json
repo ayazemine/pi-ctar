@@ -1,0 +1,197 @@
+{
+  "method": "PICTAR",
+  "scenario": "edgeTR_cloudDE",
+  "workload": "resnet",
+  "budget": 12,
+  "best_index": 5,
+  "best_params": {
+    "V": 5.789375486426968,
+    "w_lat": 0.6510305842011013,
+    "tau": 0.8350875425475374,
+    "gamma": 0.5316956833708611
+  },
+  "best_score": 0.5450054455072614,
+  "all": {
+    "0": {
+      "params": {},
+      "score": 0.5468537611196288,
+      "summary": {
+        "gco2_per_req": 0.00038285731666323547,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.7834197631034219,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "1": {
+      "params": {
+        "V": 8.554813636564628,
+        "w_lat": 1.620253394332341,
+        "tau": 0.0909424147584249,
+        "gamma": 0.2541862678542735
+      },
+      "score": 0.5493290858654187,
+      "summary": {
+        "gco2_per_req": 0.00038467363428687154,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "2": {
+      "params": {
+        "V": 1.58709942849667,
+        "w_lat": 0.3303456048971609,
+        "tau": 0.7059056911064582,
+        "gamma": 0.8624867565290054
+      },
+      "score": 0.5467525393695004,
+      "summary": {
+        "gco2_per_req": 0.0003828572969037289,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.7834199654904874,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "3": {
+      "params": {
+        "V": 0.1231462487708603,
+        "w_lat": 0.5561339864693227,
+        "tau": 0.9749831073519727,
+        "gamma": 0.20542032678162112
+      },
+      "score": 0.8713329126545238,
+      "summary": {
+        "gco2_per_req": 0.0006101550462723472,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.7834199850034972,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "4": {
+      "params": {
+        "V": 0.5774604539311963,
+        "w_lat": 1.308845841686784,
+        "tau": 0.08580484290255719,
+        "gamma": 0.6610751725104527
+      },
+      "score": 0.5493289215293096,
+      "summary": {
+        "gco2_per_req": 0.00038467351920873355,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "5": {
+      "params": {
+        "V": 5.789375486426968,
+        "w_lat": 0.6510305842011013,
+        "tau": 0.8350875425475374,
+        "gamma": 0.5316956833708611
+      },
+      "score": 0.5450054455072614,
+      "summary": {
+        "gco2_per_req": 0.00038154914178061336,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.7834197234842339,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "6": {
+      "params": {
+        "V": 0.12097939806307817,
+        "w_lat": 1.2910521122254346,
+        "tau": 0.21433861088429895,
+        "gamma": 0.3190886523883019
+      },
+      "score": 1.0573644204399684,
+      "summary": {
+        "gco2_per_req": 0.000740430872571569,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "7": {
+      "params": {
+        "V": 2.369344775591872,
+        "w_lat": 1.5288060898884424,
+        "tau": 0.6142390128869434,
+        "gamma": 0.2378075594168501
+      },
+      "score": 0.5467665026206655,
+      "summary": {
+        "gco2_per_req": 0.0003828569516977093,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.7834199365780495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "8": {
+      "params": {
+        "V": 17.303949583934475,
+        "w_lat": 0.5309198957331918,
+        "tau": 0.17525969870070546,
+        "gamma": 0.3912982349275238
+      },
+      "score": 0.5493287911770603,
+      "summary": {
+        "gco2_per_req": 0.00038467342792816104,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.8034199998619495,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "9": {
+      "params": {
+        "V": 13.466503768446328,
+        "w_lat": 1.0766595013907128,
+        "tau": 0.3495937707882576,
+        "gamma": 0.6822446468535421
+      },
+      "score": 0.5468965961123344,
+      "summary": {
+        "gco2_per_req": 0.0003828569429591193,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.7834196763661081,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "10": {
+      "params": {
+        "V": 4.454273409371573,
+        "w_lat": 1.6165379912305025,
+        "tau": 0.415534665938154,
+        "gamma": 0.22252311150549972
+      },
+      "score": 0.546795470103833,
+      "summary": {
+        "gco2_per_req": 0.00038285699024372263,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.7834198787531736,
+        "thermal_violation_rate": 0.0
+      }
+    },
+    "11": {
+      "params": {
+        "V": 4.916681709242261,
+        "w_lat": 1.874707825684051,
+        "tau": 0.6693686643968229,
+        "gamma": 0.26267297873680867
+      },
+      "score": 0.5467956426569659,
+      "summary": {
+        "gco2_per_req": 0.00038285711107592034,
+        "sla_violation_rate": 0.0,
+        "acc_mean": 0.7834198787531736,
+        "thermal_violation_rate": 0.0
+      }
+    }
+  },
+  "protocol": "random search, tune split only, ID regime, tuning seed",
+  "split": "tune",
+  "days": [
+    4
+  ],
+  "hours": 24
+}

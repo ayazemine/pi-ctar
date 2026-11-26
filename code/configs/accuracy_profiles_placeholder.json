@@ -1,0 +1,140 @@
+{
+  "placeholder": true,
+  "_comment": "PLACEHOLDER VALUES FOR SMOKE TESTS ONLY. Overwritten by env/profile_accuracy.py with real measurements. One request = batch of 32 inputs; latency_ms / energy_j are per request; flops per request.",
+  "resnet50_imagenet": {
+    "exits": [
+      {
+        "name": "exit1",
+        "acc": 0.18,
+        "flops": 60000000000.0
+      },
+      {
+        "name": "exit2",
+        "acc": 0.38,
+        "flops": 118000000000.0
+      },
+      {
+        "name": "exit3",
+        "acc": 0.66,
+        "flops": 205000000000.0
+      },
+      {
+        "name": "exit4",
+        "acc": 0.8,
+        "flops": 262000000000.0
+      }
+    ],
+    "devices": {
+      "placeholder_gpu_a": {
+        "latency_ms": [
+          8.0,
+          14.0,
+          24.0,
+          32.0
+        ],
+        "energy_j": [
+          2.0,
+          3.6,
+          6.2,
+          8.0
+        ],
+        "energy_dyn_j": [
+          1.76,
+          3.18,
+          5.48,
+          7.04
+        ],
+        "batch_size": 32
+      },
+      "placeholder_gpu_b": {
+        "latency_ms": [
+          12.0,
+          22.0,
+          38.0,
+          50.0
+        ],
+        "energy_j": [
+          2.1,
+          3.9,
+          6.8,
+          9.0
+        ],
+        "energy_dyn_j": [
+          1.86,
+          3.46,
+          6.04,
+          8.0
+        ],
+        "batch_size": 32
+      }
+    }
+  },
+  "bert_base_sst2": {
+    "exits": [
+      {
+        "name": "exit1",
+        "acc": 0.8,
+        "flops": 560000000000.0
+      },
+      {
+        "name": "exit2",
+        "acc": 0.87,
+        "flops": 1120000000000.0
+      },
+      {
+        "name": "exit3",
+        "acc": 0.91,
+        "flops": 1680000000000.0
+      },
+      {
+        "name": "exit4",
+        "acc": 0.925,
+        "flops": 2240000000000.0
+      }
+    ],
+    "devices": {
+      "placeholder_gpu_a": {
+        "latency_ms": [
+          6.0,
+          11.0,
+          16.0,
+          21.0
+        ],
+        "energy_j": [
+          1.5,
+          2.8,
+          4.1,
+          5.4
+        ],
+        "energy_dyn_j": [
+          1.32,
+          2.47,
+          3.62,
+          4.77
+        ],
+        "batch_size": 32
+      },
+      "placeholder_gpu_b": {
+        "latency_ms": [
+          9.0,
+          17.0,
+          25.0,
+          33.0
+        ],
+        "energy_j": [
+          1.6,
+          3.0,
+          4.4,
+          5.8
+        ],
+        "energy_dyn_j": [
+          1.42,
+          2.66,
+          3.9,
+          5.14
+        ],
+        "batch_size": 32
+      }
+    }
+  }
+}
