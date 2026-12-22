@@ -1,8 +1,8 @@
 # PI-CTAR: Carbon- and Thermal-Aware Routing of DNN Inference
 
-Official data, simulation archive, and code repository for the manuscript:
+Official data, simulation archive, and code repository for the paper:
 
-> **Emine Ayaz**, *"Carbon- and thermal-aware routing of DNN inference between a thermally constrained edge server and the cloud with a robust control barrier function"*, submitted to *Sustainable Computing: Informatics and Systems* (Elsevier).
+> **Emine Ayaz**, *"Carbon- and thermal-aware routing of DNN inference between a thermally constrained edge server and the cloud with a robust control barrier function"*.
 
 - **Repository URL:** [https://github.com/ayazemine/pi-ctar](https://github.com/ayazemine/pi-ctar)
 - **Author:** Emine Ayaz (Department of Computer Engineering, Bitlis Eren University, Bitlis, Türkiye — `ecengil@beu.edu.tr`, ORCID: `0000-0003-4313-8694`)
